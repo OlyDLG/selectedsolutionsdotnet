@@ -95,7 +95,7 @@ $\require{cancel}$
     <td><a href="#3.50">3.50</a></td>
   </tr>
   <tr>
-   <th colspan=10>Section 4: Polynomials</th>
+   <th colspan=11>Section 4: Polynomials</th>
   </tr>
   <tr>
     <td><a href="#4.8">4.8</a></td>
@@ -108,9 +108,9 @@ $\require{cancel}$
     <td><a href="#4.24">4.24</a></td>
     <td><a href="#4.26">4.26</a></td>
     <td><a href="#4.30">4.30</a></td>
+    <td><a href="#4.36">4.36</a></td>
   </tr>
   <tr>
-    <td><a href="#4.36">4.36</a></td>
     <td><a href="#4.40">4.40</a></td>
     <td><a href="#4.46">4.46</a></td>
     <td><a href="#4.60">4.60</a></td>
@@ -120,12 +120,10 @@ $\require{cancel}$
     <td><a href="#4.88">4.88</a></td>
     <td><a href="#4.92">4.92</a></td>
     <td><a href="#4.100">4.100</a></td>
-  </tr>
-  <tr>
     <td><a href="#4.104">4.104</a></td>
   </tr>
   <tr>
-   <th colspan=10>Section 5: Factoring Polynomials</th>
+   <th colspan=12>Section 5: Factoring Polynomials</th>
   </tr>
   <tr>
     <td><a href="#5.8">5.8</a></td>
@@ -138,10 +136,10 @@ $\require{cancel}$
     <td><a href="#5.50">5.50</a></td>
     <td><a href="#5.56">5.56</a></td>
     <td><a href="#5.60">5.60</a></td>
-  </tr>
-  <tr>
     <td><a href="#5.64">5.64</a></td>
     <td><a href="#5.68">5.68</a></td>
+  </tr>
+  <tr>
     <td><a href="#5.70">5.70</a></td>
     <td><a href="#5.74">5.74</a></td>
     <td><a href="#5.78">5.78</a></td>
@@ -150,14 +148,19 @@ $\require{cancel}$
     <td><a href="#5.102">5.102</a></td>
     <td><a href="#5.110">5.110</a></td>
     <td><a href="#5.116">5.116</a></td>
-  </tr>
-  <tr>
     <td><a href="#5.122">5.122</a></td>
     <td><a href="#5.128">5.128</a></td>
     <td><a href="#5.132">5.132</a></td>
   </tr>
   <tr>
-   <th colspan=10><a href="#SD">Section 6: Synthetic Division</a></th>
+   <th colspan=10>Section 6: Synthetic Division</th>
+  </tr>
+  <tr>
+    <td><a href="#6.6">6.6</a></td>
+    <td><a href="#6.10">6.10</a></td>
+    <td><a href="#6.16">6.16</a></td>
+    <td><a href="#6.20">6.20</a></td>
+    <td><a href="#6.26">6.26</a></td>
   </tr>
   <tr>
    <th colspan=10>Section 7: Rational Expressions</th>
@@ -187,7 +190,7 @@ $\require{cancel}$
     <td><a href="#7.94">7.94</a></td>
   </tr>
   <tr>
-   <th colspan=10>Section 8: n-th Roots; Rational Exponents</th>
+   <th colspan=12>Section 8: n-th Roots; Rational Exponents</th>
   </tr>
   <tr>
     <td><a href="#8.14">8.14</a></td>
@@ -200,10 +203,10 @@ $\require{cancel}$
     <td><a href="#8.42">8.42</a></td>
     <td><a href="#8.46">8.46</a></td>
     <td><a href="#8.50">8.50</a></td>
-  </tr>
-  <tr>
     <td><a href="#8.54">8.54</a></td>
     <td><a href="#8.58">8.58</a></td>
+  </tr>
+  <tr>
     <td><a href="#8.62">8.62</a></td>
     <td><a href="#8.66">8.66</a></td>
     <td><a href="#8.70">8.70</a></td>
@@ -212,8 +215,6 @@ $\require{cancel}$
     <td><a href="#8.82">8.82</a></td>
     <td><a href="#8.88">8.88</a></td>
     <td><a href="#8.92">8.92</a></td>
-  </tr>
-  <tr>
     <td><a href="#8.96">8.96</a></td>
     <td><a href="#8.102">8.102</a></td>
     <td><a href="#8.106">8.106</a></td>
@@ -928,10 +929,32 @@ $3(4x + 5)^2 \cdot 4(5x + 1)^2 + (4x + 5)^3 \cdot 2(5x + 1) \cdot 5 \\= (16x^2+4
 \boxed{8000x^4+26560x^3+29892x^2+12730x+1550}~\checkmark$
 <br><br>
 
-<a name="SD" class="goback" onclick="winhisback()"><b><u>Section 6: Synthetic Division</u></b></a>
+### _Section 6: Synthetic Division_
 
-In my opinion, this is a non-essential skill, especially in this day of ubiquitous, free symbolic algebra calculators (e.g., [WolframAlpha](https://www.wolframalpha.com/), [GeoGebra](https://www.geogebra.org/), [Desmos](https://www.desmos.com/)), so I am omitting this Section in my initial publication of these solutions. (For the sake of completeness, I will come back to it eventually, but probably not until I’ve finished the rest of the text.)
-<br>
+<a name="6.6" class="goback" onclick="winhisback()">__6.6__)</a>
+
+__Sln__: 
+<br><br>
+
+<a name="6.10" class="goback" onclick="winhisback()">__6.10__)</a>
+
+__Sln__: 
+<br><br>
+
+<a name="6.16" class="goback" onclick="winhisback()">__6.16__)</a>
+
+__Sln__: 
+<br><br>
+
+<a name="6.20" class="goback" onclick="winhisback()">__6.20__)</a>
+
+__Sln__: 
+<br><br>
+
+<a name="6.26" class="goback" onclick="winhisback()">__6.26__)</a>
+
+__Sln__: 
+<br><br>
 
 ### _Section 7: Rational Expressions_
 
