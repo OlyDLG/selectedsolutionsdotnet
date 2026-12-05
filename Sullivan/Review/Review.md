@@ -6,20 +6,24 @@
 </script>
 <link rel="stylesheet" href="../../Styles.css">
 <title>Solutions of Selected Exercises from Sullivan, M. "Algebra & Trigonometry, 9th Ed. Chapter 0"</title>
-$\definecolor{red}{RGB}{255,0,0}
+
+$
+\definecolor{red}{RGB}{255,0,0}
 \definecolor{orange}{RGB}{245, 165, 0}
 \definecolor{yellow}{RGB}{255,215,0}
 \definecolor{green}{RGB}{0,255,0}
 \definecolor{indigo}{RGB}{0,0,255}
 \definecolor{violet}{RGB}{138,43,226}
-\definecolor{black}{RGB}{0,0,0}$
-$\require{cancel}$
+\definecolor{black}{RGB}{0,0,0}
+\newcommand{\Frac}{\displaystyle \frac}
+\require{cancel}
+$
 
 ## <center> Selected Exercise Solutions
 <center>from</center>
 ### <center>Sullivan, M., 2012. <i>Algebra & Trigonometry, Ninth Edition.</i> Prentice Hall, Boston
 ### <center>Chapter 0: Review
-### <center>&copy; 2020, 2025 by
+### <center>&copy; 2020, 2025, 2026 by
 ### <center>[David Lawrence Goldsmith](https://www.linkedin.com/in/olydlg)
 <center>for</center>
 ## <center>[SelectedSolutionsDotNet](https://olydlg.github.io/selectedsolutionsdotnet/)</center>
@@ -156,10 +160,11 @@ $\require{cancel}$
    <th colspan=10>Section 6: Synthetic Division</th>
   </tr>
   <tr>
-    <td><a href="#6.6">6.6</a></td>
-    <td><a href="#6.10">6.10</a></td>
+    <td><a href="#6.8">6.8</a></td>
+    <td><a href="#6.12">6.12</a></td>
     <td><a href="#6.16">6.16</a></td>
-    <td><a href="#6.20">6.20</a></td>
+    <td><a href="#6.18">6.18</a></td>
+    <td><a href="#6.22">6.22</a></td>
     <td><a href="#6.26">6.26</a></td>
   </tr>
   <tr>
@@ -931,27 +936,42 @@ $3(4x + 5)^2 \cdot 4(5x + 1)^2 + (4x + 5)^3 \cdot 2(5x + 1) \cdot 5 \\= (16x^2+4
 
 ### _Section 6: Synthetic Division_
 
-<a name="6.6" class="goback" onclick="winhisback()">__6.6__)</a>
+In Problems __8__, __12__, and __16__, use synthetic division to find the quotient and remainder.
+
+<a name="6.8" class="goback" onclick="winhisback()">__6.8__)</a>
+$$
 
 __Sln__: 
 <br><br>
 
-<a name="6.10" class="goback" onclick="winhisback()">__6.10__)</a>
+<a name="6.12" class="goback" onclick="winhisback()">__6.12__)</a>
+$$
 
 __Sln__: 
 <br><br>
 
 <a name="6.16" class="goback" onclick="winhisback()">__6.16__)</a>
+$(x^5 + 1) / (x + 1)$
 
 __Sln__: 
 <br><br>
 
-<a name="6.20" class="goback" onclick="winhisback()">__6.20__)</a>
+In Problems __18__, __22__, and __26__, use synthetic division to determine if the given linear binomial is a factor of the given polynomial.
+
+<a name="6.18" class="goback" onclick="winhisback()">__6.18__)</a>
+$$
+
+__Sln__: 
+<br><br>
+
+<a name="6.22" class="goback" onclick="winhisback()">__6.22__)</a>
+$$
 
 __Sln__: 
 <br><br>
 
 <a name="6.26" class="goback" onclick="winhisback()">__6.26__)</a>
+$3x^4 + x^3 - 3x + 1, ~~x + \Frac13$
 
 __Sln__: 
 <br><br>
