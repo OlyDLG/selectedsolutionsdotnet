@@ -939,19 +939,19 @@ $3(4x + 5)^2 \cdot 4(5x + 1)^2 + (4x + 5)^3 \cdot 2(5x + 1) \cdot 5 \\= (16x^2+4
 In Problems __8__, __12__, and __16__, use synthetic division to find the quotient and remainder.
 
 <a name="6.8" class="goback" onclick="winhisback()">__6.8__)</a>
-$$
+$(-4x^3 + 2x^2 - x + 1) \div (x + 2)$
 
 __Sln__: 
 <br><br>
 
 <a name="6.12" class="goback" onclick="winhisback()">__6.12__)</a>
-$$
+$(x^5 + 5x^3 - 10) \div (x + 1)$
 
 __Sln__: 
 <br><br>
 
 <a name="6.16" class="goback" onclick="winhisback()">__6.16__)</a>
-$(x^5 + 1) / (x + 1)$
+$(x^5 + 1) \div (x + 1)$
 
 __Sln__: 
 <br><br>
@@ -959,13 +959,13 @@ __Sln__:
 In Problems __18__, __22__, and __26__, use synthetic division to determine if the given linear binomial is a factor of the given polynomial.
 
 <a name="6.18" class="goback" onclick="winhisback()">__6.18__)</a>
-$$
+$-4x^3 + 5x^2 + 8,~~x + 3$
 
 __Sln__: 
 <br><br>
 
 <a name="6.22" class="goback" onclick="winhisback()">__6.22__)</a>
-$$
+$2x^6 - 18x^4 + x^2 - 9,~~ x + 3$
 
 __Sln__: 
 <br><br>
