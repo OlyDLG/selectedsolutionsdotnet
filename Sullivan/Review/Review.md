@@ -1007,13 +1007,33 @@ Since the remainder is non-zero, $x+3~\box{\text{is not}}$ a factor of $-4x^3 + 
 <a name="6.22" class="goback" onclick="winhisback()">__6.22__)</a>
 $2x^6 - 18x^4 + x^2 - 9,~~ x + 3$
 
-__Sln__: 
+__Sln__: <br>
+$\begin{array}{r|rrrrrrr}
+-3 & 2 &  0 & -18 & 0 & 1 &  0 & -9\\
+    &    & -6 &  18 & 0 & 0 & -3 &  9\\
+\hline
+    & 2 & -6 &    0 & 0 & 1 & -3 & 0
+\end{array}$ 
+
+Since the remainder is $0$, $x + 3~\box{\text{is}}$ a factor of $2x^6 - 18x^4 + x^2 - 9$.
+
+Check: $(x + 3)(2x^5 - 6x^4 + x - 3) = 2x^6 + (6-6)x^5 - 18x^4 + x^2 + (3-3)x - 9 = 2x^6 - 18x^4 + x^2 - 9~\chec$
 <br><br>
 
 <a name="6.26" class="goback" onclick="winhisback()">__6.26__)</a>
 $3x^4 + x^3 - 3x + 1, ~~x + \Frac13$
 
-__Sln__: 
+__Sln__: <br>
+$\begin{array}{r|rrrrr}
+-\Frac13 & 3 &  1 & 0 & -3 & 1\\
+                &    & -1 & 0 &  0 & 1\\
+\hline
+                & 3 &  0  & 0 & -3 & 2
+\end{array}$ 
+
+Since the remainder is $2$, $x + \Frac13~\box{\text{is not}}$ a factor of $3x^4 + x^3 - 3x + 1$.
+
+Check: $\left(x + \Frac13\right)(3x^3 - 3) = 3x^4 + x^3 - 3x - 1 \ne 3x^4 + x^3 - 3x + 1$ (they differ by the remainder, $2$).
 <br><br>
 
 ### _Section 7: Rational Expressions_
