@@ -15,6 +15,8 @@ $
 \definecolor{indigo}{RGB}{0,0,255}
 \definecolor{violet}{RGB}{138,43,226}
 \definecolor{black}{RGB}{0,0,0}
+\newcommand{\box}{\boxed}
+\newcommand{\chec}{\checkmark}
 \newcommand{\Frac}{\displaystyle \frac}
 \require{cancel}
 $
@@ -941,7 +943,17 @@ In Problems __8__, __12__, and __16__, use synthetic division to find the quotie
 <a name="6.8" class="goback" onclick="winhisback()">__6.8__)</a>
 $(-4x^3 + 2x^2 - x + 1) \div (x + 2)$
 
-__Sln__: 
+__Sln__: <br>
+$\begin{array}{r|rrrr}
+-2 & -4 &   2 &   -1 &   1 \\
+    &      &   8 & -20 & 42\\
+\hline
+    & -4  & 10 & -21 & 43
+\end{array}$ 
+ 
+So the quotient of $(-4x^3 + 2x^2 - x + 1) \div (x + 2)$ is $\box{-4x^2 + 10x - 21}$ with a remainder of $\box{43}$.
+
+Check: $(-4x^2 + 10x - 21)(x + 2) + 43 = -4x^3 + (10 - 8)x^2 + (20 - 21)x - 42 + 43 = -4x^3 + 2x^2 - x + 1~\chec$
 <br><br>
 
 <a name="6.12" class="goback" onclick="winhisback()">__6.12__)</a>
@@ -961,7 +973,17 @@ In Problems __18__, __22__, and __26__, use synthetic division to determine if t
 <a name="6.18" class="goback" onclick="winhisback()">__6.18__)</a>
 $-4x^3 + 5x^2 + 8,~~x + 3$
 
-__Sln__: 
+__Sln__: <br>
+$\begin{array}{r|rrrr}
+-3 & -4 &   5 &    0 &     8 \\
+    &      & 12 & -51 & 153 \\
+\hline
+    & -4  & 17 & -51 & 161
+\end{array}$ 
+
+Check: $(x+3)(-4x^2 + 17x - 51) + 161 = -4x^3 + (17-12)x^2 + (51-51)x - 153 + 161 = -4x^3 + 5x^2 + 8~\chec$
+
+Since the remainder is non-zero, $x+3~\box{\text{is not}}$ a factor of $-4x^3 + 5x^2 + 8$.
 <br><br>
 
 <a name="6.22" class="goback" onclick="winhisback()">__6.22__)</a>

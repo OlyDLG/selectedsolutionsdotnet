@@ -102,6 +102,8 @@ pre code, pre tt{ background-color:transparent; border:none; }
 \definecolor{indigo}{RGB}{0,0,255}
 \definecolor{violet}{RGB}{138,43,226}
 \definecolor{black}{RGB}{0,0,0}
+\newcommand{\box}{\boxed}
+\newcommand{\chec}{\checkmark}
 \newcommand{\Frac}{\displaystyle \frac}
 \require{cancel}
 \)</p>
@@ -1050,7 +1052,17 @@ Factor \(9x^2 - 6x + 3x - 2\) by grouping.</p>
 <p><a name="6.8" class="goback" onclick="winhisback()"><strong>6.8</strong>)</a>
 \((-4x^3 + 2x^2 - x + 1) \div (x + 2)\)</p>
 
-<p><strong>Sln</strong>: 
+<p><strong>Sln</strong>: <br>
+\(\begin{array}{r|rrrr}
+-2 &amp; -4 &amp;   2 &amp;   -1 &amp;   1 \\
+    &amp;      &amp;   8 &amp; -20 &amp; 42\\
+\hline
+    &amp; -4  &amp; 10 &amp; -21 &amp; 43
+\end{array}\) </p>
+
+<p>So the quotient of \((-4x^3 + 2x^2 - x + 1) \div (x + 2)\) is \(\box{-4x^2 + 10x - 21}\) with a remainder of \(\box{43}\).</p>
+
+<p>Check: \((-4x^2 + 10x - 21)(x + 2) + 43 = -4x^3 + (10 - 8)x^2 + (20 - 21)x - 42 + 43 = -4x^3 + 2x^2 - x + 1~\chec\)
 <br><br></p>
 
 <p><a name="6.12" class="goback" onclick="winhisback()"><strong>6.12</strong>)</a>
@@ -1070,7 +1082,17 @@ Factor \(9x^2 - 6x + 3x - 2\) by grouping.</p>
 <p><a name="6.18" class="goback" onclick="winhisback()"><strong>6.18</strong>)</a>
 \(-4x^3 + 5x^2 + 8,~~x + 3\)</p>
 
-<p><strong>Sln</strong>: 
+<p><strong>Sln</strong>: <br>
+\(\begin{array}{r|rrrr}
+-3 &amp; -4 &amp;   5 &amp;    0 &amp;     8 \\
+    &amp;      &amp; 12 &amp; -51 &amp; 153 \\
+\hline
+    &amp; -4  &amp; 17 &amp; -51 &amp; 161
+\end{array}\) </p>
+
+<p>Check: \((x+3)(-4x^2 + 17x - 51) + 161 = -4x^3 + (17-12)x^2 + (51-51)x - 153 + 161 = -4x^3 + 5x^2 + 8~\chec\)</p>
+
+<p>Since the remainder is non-zero, \(x+3~\box{\text{is not}}\) a factor of \(-4x^3 + 5x^2 + 8\).
 <br><br></p>
 
 <p><a name="6.22" class="goback" onclick="winhisback()"><strong>6.22</strong>)</a>
