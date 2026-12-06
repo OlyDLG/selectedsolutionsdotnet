@@ -959,13 +959,31 @@ Check: $(-4x^2 + 10x - 21)(x + 2) + 43 = -4x^3 + (10 - 8)x^2 + (20 - 21)x - 42 +
 <a name="6.12" class="goback" onclick="winhisback()">__6.12__)</a>
 $(x^5 + 5x^3 - 10) \div (x + 1)$
 
-__Sln__: 
+__Sln__: <br>
+$\begin{array}{r|rrrrrr}
+-1 & 1 &  0 & 5 &  0 & 0 & -10\\
+    &    & -1 & 1 & -6 & 6 &  -6\\
+\hline
+    & 1 & -1 & 6 & -6 & 6 & -16
+\end{array}$ 
+ 
+So the quotient is $\box{x^4 - x^3 + 6x^2 - 6x + 6}$ with a remainder of $\box{-16}$
+
+Check: $(x + 1)(x^4 - x^3 + 6x^2 - 6x + 6) - 16 = x^5 + (1-1)x^4 + (6-1)x^3 + (6-6)x^2 + (6-6)x + 6 - 16 = x^5 + 5x^3 -10~\chec$
 <br><br>
 
 <a name="6.16" class="goback" onclick="winhisback()">__6.16__)</a>
 $(x^5 + 1) \div (x + 1)$
 
-__Sln__: 
+__Sln__: <br>
+$\begin{array}{r|rrrrrr}
+-1 & 1 &  0 & 0 &  0 & 0 &  1\\
+    &    & -1 & 1 & -1 & 1 & -1\\
+\hline
+    & 1 & -1 & 1 & -1 & 1 & 0
+\end{array}$ 
+ 
+So the quotient is $\box{x^4 - x^3 + x^2 - x + 1}$ with a remainder of $\box{0}$, i.e., $x + 1$ divides $x^5 + 1$ &quot;evenly,&quot; i.e., $x + 1$ is a factor of $x^5 + 1$.
 <br><br>
 
 In Problems __18__, __22__, and __26__, use synthetic division to determine if the given linear binomial is a factor of the given polynomial.

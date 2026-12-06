@@ -1068,13 +1068,31 @@ Factor \(9x^2 - 6x + 3x - 2\) by grouping.</p>
 <p><a name="6.12" class="goback" onclick="winhisback()"><strong>6.12</strong>)</a>
 \((x^5 + 5x^3 - 10) \div (x + 1)\)</p>
 
-<p><strong>Sln</strong>: 
+<p><strong>Sln</strong>: <br>
+\(\begin{array}{r|rrrrrr}
+-1 &amp; 1 &amp;  0 &amp; 5 &amp;  0 &amp; 0 &amp; -10\\
+    &amp;    &amp; -1 &amp; 1 &amp; -6 &amp; 6 &amp;  -6\\
+\hline
+    &amp; 1 &amp; -1 &amp; 6 &amp; -6 &amp; 6 &amp; -16
+\end{array}\) </p>
+
+<p>So the quotient is \(\box{x^4 - x^3 + 6x^2 - 6x + 6}\) with a remainder of \(\box{-16}\)</p>
+
+<p>Check: \((x + 1)(x^4 - x^3 + 6x^2 - 6x + 6) - 16 = x^5 + (1-1)x^4 + (6-1)x^3 + (6-6)x^2 + (6-6)x + 6 - 16 = x^5 + 5x^3 -10~\chec\)
 <br><br></p>
 
 <p><a name="6.16" class="goback" onclick="winhisback()"><strong>6.16</strong>)</a>
 \((x^5 + 1) \div (x + 1)\)</p>
 
-<p><strong>Sln</strong>: 
+<p><strong>Sln</strong>: <br>
+\(\begin{array}{r|rrrrrr}
+-1 &amp; 1 &amp;  0 &amp; 0 &amp;  0 &amp; 0 &amp;  1\\
+    &amp;    &amp; -1 &amp; 1 &amp; -1 &amp; 1 &amp; -1\\
+\hline
+    &amp; 1 &amp; -1 &amp; 1 &amp; -1 &amp; 1 &amp; 0
+\end{array}\) </p>
+
+<p>So the quotient is \(\box{x^4 - x^3 + x^2 - x + 1}\) with a remainder of \(\box{0}\), i.e., \(x + 1\) divides \(x^5 + 1\) &quot;evenly,&quot; i.e., \(x + 1\) is a factor of \(x^5 + 1\).
 <br><br></p>
 
 <p>In Problems <strong>18</strong>, <strong>22</strong>, and <strong>26</strong>, use synthetic division to determine if the given linear binomial is a factor of the given polynomial.</p>
