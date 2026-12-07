@@ -235,30 +235,30 @@ $
 <a name="1.4" class="goback" onclick="winhisback()">__1.4__)</a>
 &quot;The product of 5 and $x+3$ equals 6&quot; may be written as ______.
 
-__Sln__: &quot;Product&quot; means &quot;multiplication&quot; so &quot;The product of 5 and $x+3$ equals 6&quot; may be written as $\boxed{5(x+3) = 6}$
-<br>
+__Sln__: &quot;Product&quot; means &quot;multiplication&quot; so &quot;The product of 5 and $x+3$ equals 6&quot; may be written as $\boxed{5(x+3) = 6}$.
+<br><br>
 
 <a name="1.8" class="goback" onclick="winhisback()">__1.8__)</a>
 <i><b>True or False</b></i> No real number is both rational andirrational.
 
 __Sln__: An irrational number is <i>defined</i> as a number that is not rational, so $\boxed{\text{True}}$, no number is both rational and irrational.
-<br>
+<br><br>
 
-Use $U = \{0,1,2,3,4,5,6,7,8,9\} = $ universal set, $A = \{1,3,4,5,9\}, B = \{2,4,6,7,8\}$, and $C = \{1,3,4,6\}$ to findeach set.
+__14__ and __20__) Use $U = \{0,1,2,3,4,5,6,7,8,9\} = $ universal set, $A = \{1,3,4,5,9\}, B = \{2,4,6,7,8\}$, and $C = \{1,3,4,6\}$ to findeach set.
 
 <a name="1.14" class="goback" onclick="winhisback()">__1.14__)</a>
 $(A \cap B) \cup C$
 
 __Sln__: $(A \cap B) = $ everything that’s in <i>both</i> $A$ <i>and</i> $B$ so $(A \cap B) = \{4\}$, so $(A \cap B) \cup C = \{4\} \cup C = $ everything that’s in $\{4\}$ <i>or</i> in $C$ (or both) so $\{4\} \cup C = \{1,3,4,6\} = C$, so $(A \cap B) \cup C = \boxed{C}$. (In this particular case: it is certainly <i>not</i> generally true that $(A \cap B) \cup C = C$, which I emphasize because there are similar-looking statements about $\cap$ and $\cup$&mdash;called identities&mdash;which are always true.)
-<br>
+<br><br>
 
 <a name="1.20" class="goback" onclick="winhisback()">__1.20__)</a>
 $\overline{B} \cap \overline{C}$
 
 __Sln__: $\overline{B} = $ everything in $U$ but not in $B$ so $\overline{B} = \{0,1,3,5,9\}$; similarly, $\overline{C} = \{0,2,5,7,8,9\}$; and  $\overline{B} \cap \overline{C} = $ everything that’s in <i>both</i> $\overline{B}$ <i>and</i> $\overline{C}$ so finally $\overline{B} \cap \overline{C} = \boxed{\{0,5,9\}}$.
-<br>
+<br><br>
 
-In __22__ & __26__, list the numbers in each set that are: __a__) Natural numbers, __b__) Integers, __c__) Rational numbers, __d__) Irrational numbers, and __e__) Real numbers.
+__22__ & __26__) List the numbers in each set that are: __a__) Natural numbers, __b__) Integers, __c__) Rational numbers, __d__) Irrational numbers, and __e__) Real numbers.
 
 <a name="1.22" class="goback" onclick="winhisback()">__1.22__)</a>
 $B = \displaystyle \left\{-\frac{5}{3}, 2.\overline{06}, 1.25, 0, 1, \sqrt5\right\}$
@@ -269,7 +269,7 @@ __e__) They’re all real numbers.
 
 __d__) $\sqrt5$ is the only irrational number in the set (a proof is certainly possible here, but we will be providing, in a later problem, a model for how one goes about proving it, so we will not provide a proof for $\sqrt5$ here).
 
-__c__) Everything in the set <i>except</i> $\sqrt5$ is rational: $-\frac53$ can be expressed as the ratio of the integers $-5~\&~3; 0~\&~1$ can be expressed as the ratio of the integers $0~\&~1$ and $1~\&~1$, respectively; $1.25$ can be expressed as the ratio of $125~\&~100$; and $2.\overline{06} = 2 + \frac2{33}$ which can be expressed as the ratio of $68$ to $33$ (after we’ve reviewed elementary algebra, we’ll be able to review how I found this last ratio; until then, you can perform the division $\frac{68}{33}$ on a calculator to confirm; note that all we had to do was name <i>any pair</i> of integers whose ratio is the given number: we do not need to name &quot;<i>the</i>&quot; pair, because any such pair is not unique&mdash;there are always an infinite number of pairs of integers whose ratio equals any given rational number; this is why the definition of rational numbers is stated the way it is, even though that phrasing is, admittedly, somewhat awkward).
+__c__) Everything in the set <i>except</i> $\sqrt5$ is rational: $-\Frac53$ can be expressed as the ratio of the integers $-5~\&~3; 0~\&~1$ can be expressed as the ratio of the integers $0~\&~1$ and $1~\&~1$, respectively; $1.25$ can be expressed as the ratio of $125~\&~100$; and $2.\overline{06} = 2 + \Frac2{33}$ which can be expressed as the ratio of $68$ to $33$ (after we’ve reviewed elementary algebra, we’ll be able to review how I found this last ratio; until then, you can perform the division $\Frac{68}{33}$ on a calculator to confirm; note that all we had to do was name <i>any pair</i> of integers whose ratio is the given number: we do not need to name &quot;<i>the</i>&quot; pair, because any such pair is not unique&mdash;there are always an infinite number of pairs of integers whose ratio equals any given rational number; this is why the definition of rational numbers is stated the way it is, even though that phrasing is, admittedly, somewhat awkward).
 
 __b__) $0~\&~1$ are the only integers in the set.
 
@@ -283,14 +283,14 @@ __Sln__: __e__) Again, they’re all real numbers (until we learn about complex 
 
 __d__) $-\sqrt2$ and $\pi + \sqrt2$ are the irrational numbers in the set: $-\sqrt2$ because it is a (non-zero) rational number, $-1$, times an irrational number, $\sqrt2$, and such a product is always irrational (Proof: suppose $a \ne 0$ rational, $b$ irrational, and suppose their product $ab$ is rational. First note that $ab$ can’t be the rational number 0 (why, exactly?) Now, $a \ne 0$ rational means there exist integers $m, n$, both $\ne 0$ such that $a=m/n$, so $ab = (mb)/n$. If, as supposed, $ab$ is rational, that means there exist integers $M, N$, again both $\ne 0$, such that $ab = M/N = (mb)/n$. Since both $m~\&~n \ne 0$, we may multiply this last equality through by $n/m$, yielding $b=(nM)/(mN)$; but both $nM$ and $mN$ are integers (why, exactly?), so this last equation says that, <i>contrary to our supposition</i>, $b$ is rational. Thus we conclude that, &quot;self-consistently,&quot; we can’t have all three conditions&mdash;$a \ne 0$ rational, $b$ irrational, $ab$ rational&mdash;hold simultaneously; so if the first two hold, $ab$ can’t be rational, which, by definition, makes it irrational $\blacksquare$ (= &quot;proven&quot;). Question: did we need to assume $a \ne 0$? Why or why not? Hint: is the claim&mdash;a rational times an irrational is irrational&mdash;still true if the rational number in the claim is zero?) 
 
-$~~~~$As for $\pi + \sqrt2$, it is irrational because an irrational plus an irrational is always irrational. (The proof is similar to the proof just given for (rational $\ne 0$)(irrational) $=$ irrational: one assumes two numbers, $a, b$, are irrational, but their sum, $a+b$, is rational, and follows the implications of the three assumptions until doing so results in a contradiction. That result indicates that one can’t, self-consistently, have all three conditions&mdash;$a, b$ irrational, $a+b$ rational&mdash;simultaneously true; so if the first two are true, $a+b$ can’t be rational, and thus, by definition, is irrational. This method of proof&mdash;assuming the opposite of what you want to prove and showing that doing so ultimately leads to a contradiction, so therefore what you wanted to prove must be true&mdash;is called [<i>reductio ad absurdum</i>](https://simple.wikipedia.org/wiki/Reductio_ad_absurdum), and is a standard method for proving a number irrational).
+As for $\pi + \sqrt2$, it is irrational because an irrational plus an irrational is always irrational. (The proof is similar to the proof just given for (rational $\ne 0$)(irrational) $=$ irrational: one assumes two numbers, $a, b$, are irrational, but their sum, $a+b$, is rational, and follows the implications of the three assumptions until doing so results in a contradiction. That result indicates that one can’t, self-consistently, have all three conditions&mdash;$a, b$ irrational, $a+b$ rational&mdash;simultaneously true; so if the first two are true, $a+b$ can’t be rational, and thus, by definition, is irrational. This method of proof&mdash;assuming the opposite of what you want to prove and showing that doing so ultimately leads to a contradiction, so therefore what you wanted to prove must be true&mdash;is called [<i>reductio ad absurdum</i>](https://simple.wikipedia.org/wiki/Reductio_ad_absurdum), and is a standard method for proving a number irrational).
 
-__c__) $\frac12 + 10.3 = 10.8$ is the only rational number in the set (proof, consisting of finding two integers whose ratio equals $10.8$, is left to the reader).
+__c__) $\Frac12 + 10.3 = 10.8$ is the only rational number in the set (proof, consisting of finding two integers whose ratio equals $10.8$, is left to the reader).
 
 __b__ & __a__) the set contains no integers and no natural numbers.
 <br>
 
-In Problems __30__ & __36__, approximate each number: __a__) rounded and __b__) truncated to three decimal places. (Note: the text teaches a different method for [rounding](https://en.wikipedia.org/wiki/Rounding) than the one I was taught, which is called &quot;[round-half-to-even](https://en.wikipedia.org/wiki/Rounding#Rounding_half_to_even).&quot; Although I regard round-half-to-even as preferable, especially in science and finance where it is the standard, in order to avoid confusion, I will follow the method given in the text.)
+__30__ & __36__) Approximate each number: __a__) rounded and __b__) truncated to three decimal places. (Note: the text teaches a different method for [rounding](https://en.wikipedia.org/wiki/Rounding) than the one I was taught, which is called &quot;[round-half-to-even](https://en.wikipedia.org/wiki/Rounding#Rounding_half_to_even).&quot; Although I regard round-half-to-even as preferable, especially in science and finance where it is the standard, in order to avoid confusion, I will follow the method given in the text.)
 
 <a name="1.30" class="goback" onclick="winhisback()">__1.30__)</a>
 $99.05249$
