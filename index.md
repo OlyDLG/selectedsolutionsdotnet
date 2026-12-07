@@ -100,26 +100,27 @@ Ross, S., 1992, <b>\*</b><i>Applied Probability Models with Optimization Applica
 Sullivan, M., 2012, <i>Algebra \& Trigonometry, Ninth Edition</i>, Prentice Hall, Boston.
             <ul>
                [Chapter 0: Review](./Sullivan/Review/Review.html)<br>
-$~~~~~$Sections: 1. Real Numbers; 2. Algebra Essentials; 3. Geometry Essentials; 4. Polynomials; 5. Factoring Polynomials;<br>
-$~~~~~$6. Synthetic Division (just added); 7. Rational Expressions; 8. $n$-th Roots, Rational Exponents.
+$~~~~~$Sections: 1. Real Numbers$~~~~~$2. Algebra Essentials$~~~~~$3. Geometry Essentials$~~~~~$4. Polynomials$~~~~~$5. Factoring Polynomials$~~~~~$6. Synthetic Division (just added)$~~~~~$7. Rational Expressions$~~~~~$8. $n$-th Roots; Rational Exponents.
             </ul>
             <ul>
                [Chapter 1: Equations and Inequalities](./Sullivan/C1/C1.html)<br>
-$~~~~~$Sections: 1. Linear Functions; 2. Quadratic Equations; 3. Complex Numbers, Quadratic Equations in the<br> 
-$~~~~~$Complex Number System; 4. Radical Equations, Equations Quadratic in Form, Factorable Equations;<br> 
-$~~~~~$5. Solving Inequalities; 6. Equations and Inequalities Involving Absolute Value;<br> 
-$~~~~~$7. Applications: Interest, Mixture, Uniform Motion, Constant Rate Job[s].
+$~~~~~$Sections: 1. Linear Functions$~~~~~$2. Quadratic Equations$~~~~~$3. Complex Numbers; Quadratic Equations in the Complex Number System$~~~~~$4. Radical Equations; Equations Quadratic in Form; Factorable Equations$~~~~~$5. Solving Inequalities$~~~~~$6. Equations and Inequalities Involving Absolute Value$~~~~~$7. Applications: Interest, Mixture, Uniform Motion, Constant Rate Job[s].
             </ul>
             <ul>
                [Chapter 2: Graphs](./Sullivan/C2/C2.html)<br>
-$~~~~~$Sections: 1. The Distance and Midpoint Formulas; 2. Graphs of Equations in Two Variables, Intercepts, Symmetry;<br>
-$~~~~~$3. Lines; 4. Circles; 5. Variation.
+$~~~~~$Sections: 1. The Distance and Midpoint Formulas$~~~~~$2. Graphs of Equations in Two Variables; Intercepts; Symmetry$~~~~~$3. Lines$~~~~~$4. Circles$~~~~~$5. Variation.
             </ul>
             <ul>
-               [Chapter 3: Functions and Their Graphs](./Sullivan/C3/C3.html) In progress: Sections 3, 5 (partially), and 6 complete.
+               [Chapter 3: Functions and Their Graphs](./Sullivan/C3/C3.html) In progress: Sections 3, 5 (partially), and 6 complete.<br>
+$~~~~~$Sections: 1. Functions$~~~~~$2. The Graph of a Function$~~~~~$3. Properties of Functions$~~~~~$4. Library of Functions; Piecewise-defined Functions$~~~~~$5. Graphing Techniques: Transformations$~~~~~$6. Mathematical Models: Building Functions
             </ul>
             <ul>
-               [Chapter 4: Linear and Quadratic Functions](./Sullivan/C4/C4.html) In progress: Sections 3 and 5 (partially) complete.
+               [Chapter 4: Linear and Quadratic Functions](./Sullivan/C4/C4.html) In progress: Sections 3 and 5 (partially) complete.<br>
+$~~~~~$Sections: 1. Linear Functions and Their Properties$~~~~~$2. Linear Models: Building Linear Functions from Data$~~~~~$3. Quadratic Functions and Their Properties$~~~~~$4. Build Quadratic Models from Verbal Descriptions and from Data$~~~~~$5. Inequalities Involving Quadratic Functions.
+            </ul>
+            <ul>
+               [Chapter 5: Polynomial and Rational Functions](./Sullivan/C5/C5.html) In progress: Sections 1, and 4 \& 5 (partially) complete.<br>
+$~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$2. Properties of Rational Functions$~~~~~$3. The Graph of a Rational Function$~~~~~$4. Polynomial and Rational Inequalities$~~~~~$5. The Real Zeros of a Polynomial Function$~~~~~$ 6. Complex Zeros; Fundamental Theorem of Algebra.
             </ul>
             <ul> Chapter 7 : Trigonometric Functions
                 <ul>[Part 1: Sections 1-4](./Sullivan/C7/C7P1.html)$~~~~~~~$[Part 2: Sections 5-8](./Sullivan/C7/C7P2.html)
