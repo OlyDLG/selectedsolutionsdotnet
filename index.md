@@ -99,13 +99,27 @@ Ross, S., 1992, <b>\*</b><i>Applied Probability Models with Optimization Applica
 
 Sullivan, M., 2012, <i>Algebra \& Trigonometry, Ninth Edition</i>, Prentice Hall, Boston.
             <ul>
-               [Chapter 0: Review](./Sullivan/Review/Review.html)
+               [Chapter 0: Review](./Sullivan/Review/Review.html)<br>
+$~~~~~$Sections: 1. Real Numbers; 2. Algebra Essentials; 3. Geometry Essentials; 4. Polynomials; 5. Factoring Polynomials;<br>
+$~~~~~$6. Synthetic Division (just added); 7. Rational Expressions; 8. $n$-th Roots, Rational Exponents.
             </ul>
             <ul>
-               [Chapter 1: Equations and Inequalities](./Sullivan/C1/C1.html)
+               [Chapter 1: Equations and Inequalities](./Sullivan/C1/C1.html)<br>
+$~~~~~$Sections: 1. Linear Functions; 2. Quadratic Equations; 3. Complex Numbers, Quadratic Equations in the<br> 
+$~~~~~$Complex Number System; 4. Radical Equations, Equations Quadratic in Form, Factorable Equations;<br> 
+$~~~~~$5. Solving Inequalities; 6. Equations and Inequalities Involving Absolute Value;<br> 
+$~~~~~$7. Applications: Interest, Mixture, Uniform Motion, Constant Rate Job[s].
             </ul>
             <ul>
-               [Chapter 2: Graphs](./Sullivan/C2/C2.html)
+               [Chapter 2: Graphs](./Sullivan/C2/C2.html)<br>
+$~~~~~$Sections: 1. The Distance and Midpoint Formulas; 2. Graphs of Equations in Two Variables, Intercepts, Symmetry;<br>
+$~~~~~$3. Lines; 4. Circles; 5. Variation.
+            </ul>
+            <ul>
+               [Chapter 3: Functions and Their Graphs](./Sullivan/C3/C3.html) In progress: Sections 3, 5 (partially), and 6 complete.
+            </ul>
+            <ul>
+               [Chapter 4: Linear and Quadratic Functions](./Sullivan/C4/C4.html) In progress: Sections 3 and 5 (partially) complete.
             </ul>
             <ul> Chapter 7 : Trigonometric Functions
                 <ul>[Part 1: Sections 1-4](./Sullivan/C7/C7P1.html)$~~~~~~~$[Part 2: Sections 5-8](./Sullivan/C7/C7P2.html)
