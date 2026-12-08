@@ -163,11 +163,11 @@ Goldsmith, D. L., 2016, [<i>The &quot;Mortgage&quot; Difference Equation: Deriva
 
 ## Selected Answers on Quora
 
-[&quot;What is complex analysis all about beyond just saying that it’s calculus with complex numbers?&quot;](https://www.quora.com/What-is-complex-analysis-all-about-beyond-just-saying-that-its-calculus-with-complex-numbers/answer/David-Goldsmith-9) (208 upvotes)
+[&quot;What is complex analysis all about beyond just saying that it’s calculus with complex numbers?&quot;](https://www.quora.com/What-is-complex-analysis-all-about-beyond-just-saying-that-its-calculus-with-complex-numbers/answer/David-Goldsmith-9) (210 upvotes)
 
-[&quot;Why can’t $\displaystyle \frac{\sin x}{x}$ be integrated?&quot;](https://www.quora.com/Why-cant-frac-sin-x-x-be-integrated/answer/David-Goldsmith-9) (51 upvotes)
+[&quot;Why can’t $\displaystyle \frac{\sin x}{x}$ be integrated?&quot;](https://www.quora.com/Why-cant-frac-sin-x-x-be-integrated/answer/David-Goldsmith-9) (52 upvotes)
 
-[&quot;Why in the world would $e^{i\pi}= -1$&quot;](https://www.quora.com/Why-in-the-world-would-e-i-pi-1/answer/David-Goldsmith-9) (9 upvotes)
+[&quot;Why in the world would $e^{i\pi}= -1$&quot;](https://www.quora.com/Why-in-the-world-would-e-i-pi-1/answer/David-Goldsmith-9) (10 upvotes)
 
 <p>
 Broken links?  Please notify <a href="mailto:selectedsolutionsdotnet@gmail.com">selectedsolutionsdotnet@gmail.com</a></p>
