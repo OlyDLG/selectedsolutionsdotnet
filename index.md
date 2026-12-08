@@ -129,6 +129,10 @@ $~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$2. Properties of Ratio
             <ul>
                [Chapter 9: Applications of Trigonometric Functions](./Sullivan/C9/C9.html)
             </ul>
+            <ul>
+               [Chapter 12: Systems of Equations and Inequalities](./Sullivan/C12/C12.html) In progress: Section 1 partially complete.<br>
+$~~~~~$Sections: 1. Systems of Linear Equations: Substitution and Elimination$~~~~~$2. Systems of Linear Equations: Matrices$~~~~~$3. Systems of Linear Equations: Determinants$~~~~~$4. Matrix Algebra$~~~~~$5. Partial Fraction Decomposition$~~~~~$6. Systems of Nonlinear Equations$~~~~~$7. Systems of Inequalities$~~~~~$8. Linear Programming.
+            </ul>
 
 Triola, M. F., with L. Iossi, 2018, <b>\*</b><i>Elementary Statistics, 13^th Edition</i>, Pearson, Boston.
             <ul>
