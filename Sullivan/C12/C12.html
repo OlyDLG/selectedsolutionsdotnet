@@ -209,9 +209,26 @@ pre code, pre tt{ background-color:transparent; border:none; }
 <p><a name="1.60" class="goback" onclick="winhisback()"><strong>1.60</strong>)</a>
 How should $150,000 be split between two investments, one paying 10% per year, the other paying 5% per year, to yield precisely: <strong>a</strong>) $12,000 per year; and <strong>b</strong>) $14,000 per year?</p>
 
-<p><strong>Sln</strong>:</p>
+<p><strong>Sln</strong>: Let \(x = \) the amount to be invested at 10% per year, \(y = \) the amount to be invested at 5% per year; then \(0.1x = \) the yield from the 10% investment, while \(0.05y = \) the yield from the 5% investment, so the total yield is \(0.1x + 0.05y\); moreover, \(x + y = \) $150,000.&nbsp; Thus for <strong>a</strong>) we must solve the simultaneous linear equations: 
+\[
+\begin{array}{rcrcrr}
+0.1x &amp; + &amp; 0.05y &amp; = &amp; 12,000 &amp; Eq. 1 \\
+x &amp; + &amp; y &amp; = &amp; 150,000 &amp; Eq. 2
+\end{array}
+\]
+We will use elimination: multiply Eq. 2 by \(0.1\) to yield \(0.1x + 0.1y = 15,000\) and subtract Eq. 1 from this to give \(0.05y = 3000\); since \(0.05 = \Frac1{20}\), \(y = 20(3000) = \box{\$60,000}\) \(\implies x = 150,000 - 60,000 = \box{\$90,000}.\)<br>
+Check: \(90,000 + 60,000 = 150,000~\chec;~0.1(90,000) + 0.05(60,000) = 12,000.~\chec\)</p>
 
-<p><br><br></p>
+<p>For <strong>b</strong>) we must solve the system:
+\[
+\begin{array}{rcrcrr}
+0.1x &amp; + &amp; 0.05y &amp; = &amp; 14,000 \\
+x &amp; + &amp; y &amp; = &amp; 150,000 
+\end{array}
+\]
+Proceeding in the same way as above, for \(y\) we obtain the equation \(0.05y = 15,000 - 14,000 = 1,000 \implies\) \(y = 20(1,000) = \box{\$20,000} \implies x = 150,000 - 20,000 = \box{\$130,000}.\)<br>
+Check: \(130,000 + 20,000 = 150,000~\chec; 0.1(130,000) + 0.05(20,000) = 14,000.~\chec\)
+<br><br></p>
 
 <p><a name="1.66" class="goback" onclick="winhisback()"><strong>1.66</strong>)</a>
 Pamela requires 3 hours to swim 15 miles downstream (i.e., &quot;with&quot; the current) the Illinois river, and 5 hours for the return trip (i.e., &quot;against&quot; the current): what is Pamela’s average speed in still water and what is the speed of the current? </p>
