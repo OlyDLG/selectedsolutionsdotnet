@@ -257,11 +257,19 @@ Check: \(3(4 + 1) = 15~\chec; 5(4 - 1) = 15.~\chec\)
 <br><br></p>
 
 <p><a name="1.70" class="goback" onclick="winhisback()"><strong>1.70</strong>)</a>
-Determine \(a, b, c\) such that \(y = ax^2 + bx + c\) contains the points \((-1,-2), (1,-4),\) and \((2,4).\) </p>
+Determine \(a, b, c\) such that \(y = ax^2 + bx + c\) contains the points \((-1,-2)\), \((1,-4)\), and \((2,4).\) </p>
 
-<p><strong>Sln</strong>:</p>
-
-<p><br><br></p>
+<p><strong>Sln</strong>: \(y = ax^2 + bx + c\) &quot;contains a point&quot; means that the ordered pair makes the equation a true statement, so we must have:
+\[
+\begin{array}{rrrrrr}
+-2 &amp; = &amp; a(-1)^2 + b(-1) + c &amp; = &amp; a - b + c &amp; ~~~~~Eq. 1\\
+-4 &amp; = &amp; a(1)^2 + b(1) + c &amp; = &amp; a + b + c &amp;~~~~~Eq. 2\\
+4 &amp; = &amp; a(2)^2 + b(2) + c &amp; = &amp; 4a + 2b + c &amp;~~~~~Eq. 3
+\end{array}
+\]
+Adding Eq. 1 to Eq. 2 yields \(2a + 2c = -6 \implies a + c = -3\) (Eq. 4); adding 2 times Eq. 1 to Eq. 3 yields \(6a + 3c = 0\) (Eq. 5); subtracting 3 times Eq. 4 from Eq. 5 yields \(3a = 9 \implies \box{a = 3}\); \(3 + c = -3 \implies \box{c = -6}\); \(-4 = 3 + b - 6 \implies \box{b = -1}.\)<br>
+Check: \(3(-1)^2 - (-1) - 6 = -2~\chec\); \(3(1)^2 - (1) - 6 = -4~\chec\); \(3(2)^2 - (2) - 6 = 4.~\chec\)<br>
+<br><br></p>
 
 <p><a name="1.74" class="goback" onclick="winhisback()"><strong>1.74</strong>)</a>
 Application of Kirchhoff’s Rules to the electric circuit shown in the text results in the system of equations:
