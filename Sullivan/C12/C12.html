@@ -212,8 +212,8 @@ How should $150,000 be split between two investments, one paying 10% per year, t
 <p><strong>Sln</strong>: Let \(x = \) the amount to be invested at 10% per year, \(y = \) the amount to be invested at 5% per year; then \(0.1x = \) the yield from the 10% investment, while \(0.05y = \) the yield from the 5% investment, so the total yield is \(0.1x + 0.05y\); moreover, \(x + y = \) $150,000.&nbsp; Thus for <strong>a</strong>) we must solve the simultaneous linear equations: 
 \[
 \begin{array}{rcrcrr}
-0.1x &amp; + &amp; 0.05y &amp; = &amp; 12,000 &amp; Eq. 1 \\
-x &amp; + &amp; y &amp; = &amp; 150,000 &amp; Eq. 2
+0.1x &amp; + &amp; 0.05y &amp; = &amp; 12,000 &amp; ~~~~~ \text{Eq. 1} \\
+x &amp; + &amp; y &amp; = &amp; 150,000 &amp; ~~~~~ \text{Eq. 2}
 \end{array}
 \]
 We will use elimination: multiply Eq. 2 by \(0.1\) to yield \(0.1x + 0.1y = 15,000\) and subtract Eq. 1 from this to give \(0.05y = 3000\); since \(0.05 = \Frac1{20}\), \(y = 20(3000) = \box{\$60,000}\) \(\implies x = 150,000 - 60,000 = \box{\$90,000}.\)<br>
@@ -262,9 +262,9 @@ Determine \(a, b, c\) such that \(y = ax^2 + bx + c\) contains the points \((-1,
 <p><strong>Sln</strong>: \(y = ax^2 + bx + c\) &quot;contains a point&quot; means that the ordered pair makes the equation a true statement, so we must have:
 \[
 \begin{array}{rrrrrr}
--2 &amp; = &amp; a(-1)^2 + b(-1) + c &amp; = &amp; a - b + c &amp; ~~~~~Eq. 1\\
--4 &amp; = &amp; a(1)^2 + b(1) + c &amp; = &amp; a + b + c &amp;~~~~~Eq. 2\\
-4 &amp; = &amp; a(2)^2 + b(2) + c &amp; = &amp; 4a + 2b + c &amp;~~~~~Eq. 3
+-2 &amp; = &amp; a(-1)^2 + b(-1) + c &amp; = &amp; a - b + c &amp; ~~~~~\text{Eq. 1}\\
+-4 &amp; = &amp; a(1)^2 + b(1) + c &amp; = &amp; a + b + c &amp;~~~~~\text{Eq. 2}\\
+4 &amp; = &amp; a(2)^2 + b(2) + c &amp; = &amp; 4a + 2b + c &amp;~~~~~\text{Eq. 3}
 \end{array}
 \]
 Adding Eq. 1 to Eq. 2 yields \(2a + 2c = -6 \implies a + c = -3\) (Eq. 4); adding 2 times Eq. 1 to Eq. 3 yields \(6a + 3c = 0\) (Eq. 5); subtracting 3 times Eq. 4 from Eq. 5 yields \(3a = 9 \implies \box{a = 3}\); \(3 + c = -3 \implies \box{c = -6}\); \(-4 = 3 + b - 6 \implies \box{b = -1}.\)<br>
@@ -273,17 +273,28 @@ Check: \(3(-1)^2 - (-1) - 6 = -2~\chec\); \(3(1)^2 - (1) - 6 = -4~\chec\); \(3(2
 
 <p><a name="1.74" class="goback" onclick="winhisback()"><strong>1.74</strong>)</a>
 Application of Kirchhoff’s Rules to the electric circuit shown in the text results in the system of equations:
-\[\begin{eqnarray}
-I_3 &amp; = &amp; ~\:I_1 &amp; + &amp; ~\:I_2 \\
-8~ &amp; = &amp; 4I_3 &amp; + &amp; 6I_2 \\
-8I_1 &amp; = &amp; ~\:4 &amp; + &amp; 6I_2
-\end{eqnarray}
+\[\begin{array}{rrrrrr}
+I_3 &amp; = &amp; I_1 &amp; + &amp; I_2 &amp; ~~~~~ \text{Eq. 1o} \\
+8 &amp; = &amp; 4I_3 &amp; + &amp; 6I_2 &amp; ~~~~~ \text{Eq. 2o} \\
+8I_1 &amp; = &amp; 4 &amp; + &amp; 6I_2 &amp; ~~~~~ \text{Eq. 3o}
+\end{array}
 \]
 Find the currents \(I_1, I_2,\) and \(I_3.\)</p>
 
-<p><strong>Sln</strong>:</p>
-
-<p><br><br></p>
+<p><strong>Sln</strong>: Begin by writing the equations in a more ordered form (so that we have a clearer idea of what to add to what):
+\[
+\begin{array}{rrrrrrrr}
+I_1 &amp; + &amp; I_2 &amp; - &amp; I_3 &amp; = &amp; 0 &amp; ~~~~~ \text{Eq. 1} \\
+      &amp;     &amp; 6I_2 &amp; + &amp; 4I_3 &amp; = &amp; 8 &amp; ~~~~~ \text{Eq. 2} \\
+8I_1 &amp; - &amp; 6I_2 &amp;    &amp;         &amp; = &amp; 4 &amp; ~~~~~ \text{Eq. 3}
+\end{array}
+\]
+Now we can see what to do: add Eq. 2 and Eq. 3 \(\implies 8I_1 + 4I_3 = 12\) (Eq. 4); add 6 times Eq. 1 to Eq. 3 \(\implies 14I_1 - 6I_3 = 4\) (Eq. 5); now add 3 times Eq. 4, \(24I_1 + 12I_3 = 36\) to 2 times Eq. 5, \(28I_1 - 12I_3 = 8\) \(\implies 52I_1 = 44 \implies \box{I_1 = \frac{11}{13}}\); substituting this into Eq. 3 yields \(6I_2 = \Frac{88}{13} - 4 = \Frac{36}{13} \implies \box{I_2 = \frac6{13}}\); and substituting this into Eq. 2 yields \(4I_3 = 8 - \Frac{36}{13} \implies \box{I_3 = \frac{17}{13}}.\)<br>
+Check (in the original equations):<br>
+Eq. 1o: \(\Frac{17}{13} = \Frac{11}{13} + \Frac6{13}~\chec\);<br> 
+Eq. 2o: \(8 = \Frac{17}{13}(4) + \Frac6{13}(6) = \Frac{68 + 36}{13} = \Frac{104}{13}~\chec\);<br>
+Eq. 3o: \(\Frac{11}{13}(8) = \Frac{88}{13} = 4 + \Frac6{13}(6) = \Frac{52 + 36}{13} = \Frac{88}{13}.~\chec\)
+<br><br></p>
 
 <h2>Section 2: Systems of Linear Equations: Matrices</h2>
 
