@@ -97,10 +97,11 @@ Ross, S., 1992, <b>\*</b><i>Applied Probability Models with Optimization Applica
                [Chapter 1: Introduction to Stochastic Processes](./Ross/APMwOA/C1.html)
             </ul>
 
-Sullivan, M., 2012, <i>Algebra \& Trigonometry, Ninth Edition</i>, Prentice Hall, Boston.
+Sullivan, M., 2012, <i>Algebra \& Trigonometry, Ninth Edition</i>, Prentice Hall, Boston.<br> 
+$~~~$Section listing key: black font = completed, <span class="incomplete"> grey font = in progress</sp>
             <ul>
                [Chapter 0: Review](./Sullivan/Review/Review.html)<br>
-$~~~~~$Sections: 1. Real Numbers$~~~~~$2. Algebra Essentials$~~~~~$3. Geometry Essentials$~~~~~$4. Polynomials$~~~~~$5. Factoring Polynomials$~~~~~$6. Synthetic Division (just added)$~~~~~$7. Rational Expressions$~~~~~$8. $n$-th Roots; Rational Exponents.
+$~~~~~$Sections: 1. Real Numbers$~~~~~$2. Algebra Essentials$~~~~~$3. Geometry Essentials$~~~~~$4. Polynomials$~~~~~$5. Factoring Polynomials$~~~~~$6. Synthetic Division (added 12/26)$~~~~~$7. Rational Expressions$~~~~~$8. $n$-th Roots; Rational Exponents.
             </ul>
             <ul>
                [Chapter 1: Equations and Inequalities](./Sullivan/C1/C1.html)<br>
@@ -111,16 +112,16 @@ $~~~~~$Sections: 1. Linear Functions$~~~~~$2. Quadratic Equations$~~~~~$3. Compl
 $~~~~~$Sections: 1. The Distance and Midpoint Formulas$~~~~~$2. Graphs of Equations in Two Variables; Intercepts; Symmetry$~~~~~$3. Lines$~~~~~$4. Circles$~~~~~$5. Variation.
             </ul>
             <ul>
-               [Chapter 3: Functions and Their Graphs](./Sullivan/C3/C3.html) In progress: Sections 3, 5 (partially), and 6 complete.<br>
-$~~~~~$Sections: 1. Functions$~~~~~$2. The Graph of a Function$~~~~~$3. Properties of Functions$~~~~~$4. Library of Functions; Piecewise-defined Functions$~~~~~$5. Graphing Techniques: Transformations$~~~~~$6. Mathematical Models: Building Functions
+               [Chapter 3: Functions and Their Graphs](./Sullivan/C3/C3.html)<br>
+$~~~~~$Sections: <!--1. Functions$~~~~~$2. The Graph of a Function$~~~~~$-->3. Properties of Functions$~~~~~$<!--4. Library of Functions; Piecewise-defined Functions$~~~~~$--><sp class="incomplete">5. Graphing Techniques: Transformations</sp>$~~~~~$6. Mathematical Models: Building Functions.
             </ul>
             <ul>
-               [Chapter 4: Linear and Quadratic Functions](./Sullivan/C4/C4.html) In progress: Sections 3 and 5 (partially) complete.<br>
-$~~~~~$Sections: 1. Linear Functions and Their Properties$~~~~~$2. Linear Models: Building Linear Functions from Data$~~~~~$3. Quadratic Functions and Their Properties$~~~~~$4. Build Quadratic Models from Verbal Descriptions and from Data$~~~~~$5. Inequalities Involving Quadratic Functions.
+               [Chapter 4: Linear and Quadratic Functions](./Sullivan/C4/C4.html)<br>
+$~~~~~$Sections: <!--1. Linear Functions and Their Properties$~~~~~$2. Linear Models: Building Linear Functions from Data$~~~~~$-->3. Quadratic Functions and Their Properties$~~~~~$<!--4. Build Quadratic Models from Verbal Descriptions and from Data$~~~~~$--><sp class="incomplete">5. Inequalities Involving Quadratic Functions</sp>.
             </ul>
             <ul>
-               [Chapter 5: Polynomial and Rational Functions](./Sullivan/C5/C5.html) In progress: Sections 1, and 4 \& 5 (partially) complete.<br>
-$~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$2. Properties of Rational Functions$~~~~~$3. The Graph of a Rational Function$~~~~~$4. Polynomial and Rational Inequalities$~~~~~$5. The Real Zeros of a Polynomial Function$~~~~~$ 6. Complex Zeros; Fundamental Theorem of Algebra.
+               [Chapter 5: Polynomial and Rational Functions](./Sullivan/C5/C5.html)<br>
+$~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$<!--2. Properties of Rational Functions$~~~~~$3. The Graph of a Rational Function$~~~~~$--><sp class="incomplete">4. Polynomial and Rational Inequalities$~~~~~$5. The Real Zeros of a Polynomial Function</sp><!--$~~~~~$ 6. Complex Zeros; Fundamental Theorem of Algebra-->.
             </ul>
             <ul> Chapter 7 : Trigonometric Functions
                 <ul>[Part 1: Sections 1-4](./Sullivan/C7/C7P1.html)$~~~~~~~$[Part 2: Sections 5-8](./Sullivan/C7/C7P2.html)
@@ -130,8 +131,9 @@ $~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$2. Properties of Ratio
                [Chapter 9: Applications of Trigonometric Functions](./Sullivan/C9/C9.html)
             </ul>
             <ul>
-               [Chapter 12: Systems of Equations and Inequalities](./Sullivan/C12/C12.html) In progress: Section 1 partially complete.<br>
-$~~~~~$Sections: 1. Systems of Linear Equations: Substitution and Elimination$~~~~~$2. Systems of Linear Equations: Matrices$~~~~~$3. Systems of Linear Equations: Determinants$~~~~~$4. Matrix Algebra$~~~~~$5. Partial Fraction Decomposition$~~~~~$6. Systems of Nonlinear Equations$~~~~~$7. Systems of Inequalities$~~~~~$8. Linear Programming.
+               [Chapter 12: Systems of Equations and Inequalities](./Sullivan/C12/C12.html)<br>
+$~~~~~$Sections: 1. Systems of Linear Equations: Substitution and Elimination
+<!--$~~~~~$2. Systems of Linear Equations: Matrices$~~~~~$3. Systems of Linear Equations: Determinants$~~~~~$4. Matrix Algebra$~~~~~$5. Partial Fraction Decomposition$~~~~~$6. Systems of Nonlinear Equations$~~~~~$7. Systems of Inequalities$~~~~~$8. Linear Programming-->.
             </ul>
 
 Triola, M. F., with L. Iossi, 2018, <b>\*</b><i>Elementary Statistics, 13^th Edition</i>, Pearson, Boston.
