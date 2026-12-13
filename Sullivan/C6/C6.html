@@ -537,11 +537,11 @@ function \(f \circ g\) is also odd.</p>
 <p><a name="6.60" class="goback" onclick="winhisback()"><strong>6.60</strong></a>)
 \(3^x - 14 \cdot 3^{-x} = 5\) </p>
 
-<p><strong>Sln</strong>: There are (at least) a couple ways to go about this: I’m going to &quot;skip a step&quot; and &quot;jump&quot; straight to multiplying through by \(3^x\) (reader: why is it &quot;safe&quot; to do this?&nbsp; Hint: why might it not be &quot;safe&quot; to do, and why can’t that happen for \(3^x\)?)&nbsp; We have:</p>
+<p><strong>Sln</strong>: There are (at least) a couple ways to go about this: I’m going to &quot;skip a step&quot; and &quot;jump&quot; straight to multiplying through by \(3^x\) (reader: why is it &quot;safe&quot; to do this?&nbsp; Hint: why might it be &quot;un-safe&quot; to do, and why can’t that happen for \(3^x\)?) which yields:</p>
 
-<p>\(3^x(3^x - 14 \cdot 3^{-x}) = 5(3^x) \implies (3^x)^2 - 14 \cdot 3^{x-x} = 5(3^x) \implies (3^x)^2 - 5(3^x) - 14 = 0 = y^2 - 5y - 14, y = 3^x \implies\) \((y-7)(y+2)=0 \implies y=7=3^x\) or \(y=-2=3^x\), the latter of which is impossible, so we get \(\box{x=\log_3 7 \doteq 1.771}\)</p>
+<p>\(3^x(3^x - 14 \cdot 3^{-x}) = 5(3^x) \implies (3^x)^2 - 14 \cdot 3^{x-x} = 5(3^x) \implies (3^x)^2 - 5(3^x) - 14 = 0 = y^2 - 5y - 14\) with \(y = 3^x \implies\) \((y-7)(y+2)=0 \implies y=7=3^x\) or \(y=-2=3^x\), the latter of which is impossible, so we get \(\box{x=\log_3 7 \doteq 1.771}.\)</p>
 
-<p><strong>Check</strong>: \(3^{\ds \log_3 7} - 14 \cdot 3^{\ds -\log_3 7} = 7 - 14(3^{\log_3 \Frac17}) = 7 - 14(\Frac17) = 7 - 2 = 5~~\chec\)
+<p><strong>Check</strong>: \(3^{\ds \log_3 7} - 14 \cdot 3^{\ds -\log_3 7} = 7 - 14(3^{\log_3 \Frac17}) = 7 - 14(\Frac17) = 7 - 2 = 5.~~\chec\)
 <br><br></p>
 
 <p><strong>64</strong>, <strong>69</strong>, <strong>74</strong>) Solve using a graphing utility, giving the answer rounded to the nearest hundredth.</p>
@@ -551,27 +551,27 @@ function \(f \circ g\) is also odd.</p>
 
 <p><strong>Sln</strong>: There are two ways to solve equations like this graphically: one can either plot, on the same set of axes, the function on the left and the function on the right and use these graphs to identify where they intersect; or one can subtract one side from the other (it doesn’t matter which), thereby obtaining an equivalent equation (with one side a new function and the other side equal to zero), plot that single function and use the graph to identify where that new function intersects the the \(x\)-axis, i.e., equals zero; personally, I prefer the second approach.  </p>
 
-<p>So, below is a plot of \(f(x) = e^{2x} - (x+2)\), in which both the graph of \(f\) and its zeros (of which there are two) were constructed/found using GeoGebra (see <a href="#Credits">Credits</a> below) and its Root command.</p>
+<p>So, below is a plot of \(f(x) = e^{2x} - (x+2)\), in which both the graph of \(f\) and its zeros (of which there are two) were constructed/found using GeoGebra (see <a href="#Credits">Credits</a> below) and its <code>Root</code> command.</p>
 
 <p><img src="./Graphs/SullivanC6S6P64.png"></p>
 
-<p><strong>Check</strong>: \(e^{2(-1.98)} \doteq 0.019, (-1.98) + 2 = 0.02~~\chec\) (that’s the best we can hope for when retaining only two decimal places of precision);</p>
+<p><strong>Check</strong>: \(e^{2(-1.98)} \doteq 0.019\), \((-1.98) + 2 = 0.02~~\chec\) (that’s the best we can hope for when retaining only two decimal places of precision);</p>
 
-<p>\(e^{2(0.45)} \doteq 2.46, (0.45) + 2 = 2.45~~\chec\) (ditto.)</p>
+<p>\(e^{2(0.45)} \doteq 2.46, (0.45) + 2 = 2.45~~\chec\) (ditto).</p>
 
-<p>Thus, to two decimal places, \(e^{2x} = x + 2\) at \(\box{x=-1.98}\) and at \(\box{x = 0.45}\)
+<p>Thus, to two decimal places, \(e^{2x} = x + 2\) at \(\box{x=-1.98}\) and at \(\box{x = 0.45}.\)
 <br><br></p>
 
 <p><a name="6.69" class="goback" onclick="winhisback()"><strong>6.69</strong></a>)
 \(\ln x = x^3 - 1\) </p>
 
-<p><strong>Sln</strong>: Plotting \(f(x) = \ln x - (x^3 - 1)\) using GeoGebra and using its Root command:</p>
+<p>Sin: Plotting \(f(x) = \ln x - (x^3 - 1)\) using GeoGebra and using its <code>Root</code> command:</p>
 
 <p><img src="./Graphs/SullivanC6S6P69.png"> </p>
 
 <p>we see there are zeros at \(x \doteq 0.39\) and at \(x = 1\), the latter of which turns out to be exact.</p>
 
-<p><strong>Check</strong>: \(\ln (0.39) \doteq -0.94, (0.39)^3 - 1 \doteq -0.94~~\chec\)</p>
+<p><strong>Check</strong>: \(\ln (0.39) \doteq -0.94\), \((0.39)^3 - 1 \doteq -0.94~~\chec\)</p>
 
 <p>The check for \(x = 1\) is left to the reader.</p>
 
@@ -585,19 +585,19 @@ function \(f \circ g\) is also odd.</p>
 
 <p><img src="./Graphs/SullivanC6S6P74.png"></p>
 
-<p>and using GeoGebra’s Root command, we see that there is one zero at \(x \doteq 0.57\).</p>
+<p>and using GeoGebra’s <code>Root</code> command, we see that there is one zero at \(x \doteq 0.57\).</p>
 
-<p><strong>Check</strong>: \(e^{-0.57} \doteq 0.57, -\ln(0.57) \doteq 0.56~~\chec\)</p>
+<p><strong>Check</strong>: \(e^{-0.57} \doteq 0.57\), \(-\ln(0.57) \doteq 0.56~~\chec\)</p>
 
-<p>Therefore \(e^{-x} = -\ln x\) at approximately \(\box{x = 0.57}\)
+<p>Therefore \(e^{-x} = -\ln x\) at approximately \(\box{x = 0.57}\).
 <br><br></p>
 
-<p>Henceforth, express solutions exactly and, if irrational, rounded to the nearest thousandth.</p>
+<p><strong>Henceforth, express solutions exactly and, if irrational, rounded to the nearest thousandth.</strong></p>
 
 <p><a name="6.78" class="goback" onclick="winhisback()"><strong>6.78</strong></a>)
 \(\log_9 x + 3\log_3 x = 14\) </p>
 
-<p><strong>Sln</strong>: Start by using the change-of-base formula: \(\log_9 x + 3\log_3 x = \Frac{\log_3 x}{\log_3 9} + 3\log_3 x = \Frac{\log_3 x}2 + 3\log_3 x = \left(\Frac12+3\right)\log_3 x = \Frac72\log_3 x =14 \implies \log_3 x = 14\left(\Frac27\right)\) \(\implies \log_3 x = 4 \implies \box{x=3^4=81}\)</p>
+<p><strong>Sln</strong>: Start by using the change-of-base formula: \(\log_9 x + 3\log_3 x = \Frac{\log_3 x}{\log_3 9} + 3\log_3 x = \Frac{\log_3 x}2 + 3\log_3 x = \left(\Frac12+3\right)\log_3 x = \Frac72\log_3 x =14 \implies \log_3 x = 14\left(\Frac27\right)\) \(\implies \log_3 x = 4 \implies \box{x=3^4=81}.\)</p>
 
 <p><strong>Check</strong>: Left to the reader.
 <br><br></p>
@@ -605,11 +605,11 @@ function \(f \circ g\) is also odd.</p>
 <p><a name="6.83" class="goback" onclick="winhisback()"><strong>6.83</strong></a>)
 \(\Frac{e^x - e^{-x}}2 = 2\)</p>
 
-<p><strong>Sln</strong>: This Problem is <q>special</q> because this combination of \(e^x\) and \(e^{-x}\) (and the one in Problem 82) is important enough in later math, physics, and engineering, that it has received its own special name: \(\sinh x \equiv \Frac{e^x-e^{-x}}2\) (and \(\cosh x \equiv \Frac{e^x+e^{-x}}2\)).</p>
+<p><strong>Sln</strong>: This Problem is &quot;special&quot; because this combination of \(e^x\) and \(e^{-x}\) (and the one in Problem 82) is important enough in later math, physics, and engineering, that it has received its own special name: \(\sinh x \equiv \Frac{e^x-e^{-x}}2\) (and \(\cosh x \equiv \Frac{e^x+e^{-x}}2\)).</p>
 
-<p>Start by multiplying through by \(2e^x\): \(2e^x\left(\Frac{e^x - e^{-x}}2\right) = 2e^x(2) \implies (e^x)^2 - 1 = 4e^x \implies (e^x)^2 - 4e^x - 1 = 0\) \(\implies y^2 - 4y -1 = 0, y = e^x \implies y = \Frac{4 \pm \sqrt{16 - 4(1)(-1)}}2 = \Frac{4\pm\sqrt{20}}2 = 2 \pm \sqrt5 = e^x.~\) But \(\sqrt5 \doteq 2.236 \gt 2 \implies 2 - \sqrt5 \lt 0 \implies e^x = 2-\sqrt5\) has no solution; therefore, \(\box{x = \ln(2+\sqrt5) \doteq 1.444}\) is the one and only solution.</p>
+<p>Start by multiplying through by \(2e^x\): \(2e^x\left(\Frac{e^x - e^{-x}}2\right) = 2e^x(2) \implies (e^x)^2 - 1 = 4e^x \implies (e^x)^2 - 4e^x - 1 = 0\) \(\implies y^2 - 4y -1 = 0\) with \(y = e^x \implies y = \Frac{4 \pm \sqrt{16 - 4(1)(-1)}}2 = \Frac{4\pm\sqrt{20}}2 = 2 \pm \sqrt5 = e^x.\)&nbsp; But \(\sqrt5 \doteq 2.236 \gt 2 \implies 2 - \sqrt5 \lt 0 \implies e^x = 2-\sqrt5\) has no solution; therefore, \(\box{x = \ln(2+\sqrt5) \doteq 1.444}\) is the one and only solution.</p>
 
-<p><strong>Check</strong>: \(\Frac{e^{\ln(2+\sqrt5)} - e^{-\ln(2+\sqrt5)}}2 = \Frac12\left[(2+\sqrt5)-\Frac1{2+\sqrt5}\right] = \Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{(2+\sqrt5)(2-\sqrt5)}\right]=\Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{4-5}\right]\) \(=\Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{-1}\right]=\Frac12(2+\sqrt5+2-\sqrt5) = \Frac12(4) = 2~~\chec\)
+<p><strong>Check</strong>: \(\Frac{e^{\ln(2+\sqrt5)} - e^{-\ln(2+\sqrt5)}}2 = \Frac12\left[(2+\sqrt5)-\Frac1{2+\sqrt5}\right] = \Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{(2+\sqrt5)(2-\sqrt5)}\right]=\Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{4-5}\right] =\) \(\Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{-1}\right]=\Frac12(2+\sqrt5+2-\sqrt5) = \Frac12(4) = 2.~~\chec\)
 <br><br></p>
 
 <p><a name="6.88" class="goback" onclick="winhisback()"><strong>6.88</strong></a>)
@@ -644,7 +644,7 @@ Given \(f(x) = \log_3(x + 5), g(x) = \log_3(x - 1)\)</p>
 <p><br><br></p>
 
 <p><a name="6.98" class="goback" onclick="winhisback()"><strong>6.98</strong></a>)
-Given the 2009 world population model \(P(t) = 6.78(1.0114)^{t-2009}, P = \) world population in billions of people, \(t =\) year</p>
+Given the 2009 world population model \(P(t) = 6.78(1.0114)^{t-2009}\), \(P = \) world population in billions of people, \(t =\) year:</p>
 
 <p><strong>a</strong>) When will the world population be 8.7 billion people?</p>
 
