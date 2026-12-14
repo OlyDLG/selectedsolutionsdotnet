@@ -208,8 +208,8 @@ pre code, pre tt{ background-color:transparent; border:none; }
     <td><a href="#6.74">6.74</a></td>
     <td><a href="#6.78">6.78</a></td>
     <td><a href="#6.83">6.83</a></td>
-    <td><a href="#6.88">6.88</a></td>
-    <td><a href="#6.93">6.93</a></td>
+    <!--td><a href="#6.88">6.88</a></td>
+    <td><a href="#6.93">6.93</a></td-->
     <td><a href="#6.98">6.98</a></td>
   </tr>
   <tr>
@@ -542,7 +542,7 @@ __Sln__:
 
 <p>\(3^x(3^x - 14 \cdot 3^{-x}) = 5(3^x) \implies (3^x)^2 - 14 \cdot 3^{x-x} = 5(3^x) \implies (3^x)^2 - 5(3^x) - 14 = 0 = y^2 - 5y - 14\) with \(y = 3^x \implies\) \((y-7)(y+2)=0 \implies y=7=3^x\) or \(y=-2=3^x\), the latter of which is impossible, so we get \(\box{x=\log_3 7 \doteq 1.771}.\)</p>
 
-<p><strong>Check</strong>: \(3^{\ds \log_3 7} - 14 \cdot 3^{\ds -\log_3 7} = 7 - 14(3^{\log_3 \Frac17}) = 7 - 14(\Frac17) = 7 - 2 = 5.~~\chec\)
+<p><strong>Check</strong>: \(3^{\ds \log_3 7} - 14 \cdot 3^{\ds -\log_3 7} = 7 - 14(3^{\ds{\log_3(1/7)}}) = 7 - 14\left(\Frac17\right) = 7 - 2 = 5.~~\chec\)
 <br><br></p>
 
 <p><strong>64</strong>, <strong>69</strong>, <strong>74</strong>) Solve using a graphing utility, giving the answer rounded to the nearest hundredth.</p>
@@ -556,9 +556,9 @@ __Sln__:
 
 <p><img src="./Graphs/SullivanC6S6P64.png"></p>
 
-<p><strong>Check</strong>: \(e^{2(-1.98)} \doteq 0.019\), \((-1.98) + 2 = 0.02~~\chec\) (that’s the best we can hope for when retaining only two decimal places of precision);</p>
+<p><strong>Check</strong>: \(e^{\ds{2(-1.98)}} \doteq 0.019\), \((-1.98) + 2 = 0.02~~\chec\) (that’s the best we can hope for when retaining only two decimal places of precision);</p>
 
-<p>\(e^{2(0.45)} \doteq 2.46, (0.45) + 2 = 2.45~~\chec\) (ditto).</p>
+<p>\(e^{\ds{2(0.45)}} \doteq 2.46, (0.45) + 2 = 2.45~~\chec\) (ditto).</p>
 
 <p>Thus, to two decimal places, \(e^{2x} = x + 2\) at \(\box{x=-1.98}\) and at \(\box{x = 0.45}.\)
 <br><br></p>
@@ -566,7 +566,7 @@ __Sln__:
 <p><a name="6.69" class="goback" onclick="winhisback()"><strong>6.69</strong></a>)
 \(\ln x = x^3 - 1\) </p>
 
-<p>Sin: Plotting \(f(x) = \ln x - (x^3 - 1)\) using GeoGebra and using its <code>Root</code> command:</p>
+<p><strong>Sln</strong>: Plotting \(f(x) = \ln x - (x^3 - 1)\) using GeoGebra and using its <code>Root</code> command:</p>
 
 <p><img src="./Graphs/SullivanC6S6P69.png"> </p>
 
@@ -588,9 +588,9 @@ __Sln__:
 
 <p>and using GeoGebra’s <code>Root</code> command, we see that there is one zero at \(x \doteq 0.57\).</p>
 
-<p><strong>Check</strong>: \(e^{-0.57} \doteq 0.57\), \(-\ln(0.57) \doteq 0.56~~\chec\)</p>
+<p><strong>Check</strong>: \(e^{\ds{-0.57}} \doteq 0.57\), \(-\ln(0.57) \doteq 0.56~~\chec\)</p>
 
-<p>Therefore \(e^{-x} = -\ln x\) at approximately \(\box{x = 0.57}\).
+<p>Therefore \(e^{-x} = -\ln x\) at approximately \(\box{x = 0.57}\)
 <br><br></p>
 
 <p><strong>Henceforth, express solutions exactly and, if irrational, rounded to the nearest thousandth.</strong></p>
@@ -610,55 +610,55 @@ __Sln__:
 
 <p>Start by multiplying through by \(2e^x\): \(2e^x\left(\Frac{e^x - e^{-x}}2\right) = 2e^x(2) \implies (e^x)^2 - 1 = 4e^x \implies (e^x)^2 - 4e^x - 1 = 0\) \(\implies y^2 - 4y -1 = 0\) with \(y = e^x \implies y = \Frac{4 \pm \sqrt{16 - 4(1)(-1)}}2 = \Frac{4\pm\sqrt{20}}2 = 2 \pm \sqrt5 = e^x.\)&nbsp; But \(\sqrt5 \doteq 2.236 \gt 2 \implies 2 - \sqrt5 \lt 0 \implies e^x = 2-\sqrt5\) has no solution; therefore, \(\box{x = \ln(2+\sqrt5) \doteq 1.444}\) is the one and only solution.</p>
 
-<p><strong>Check</strong>: \(\Frac{e^{\ln(2+\sqrt5)} - e^{-\ln(2+\sqrt5)}}2 = \Frac12\left[(2+\sqrt5)-\Frac1{2+\sqrt5}\right] = \Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{(2+\sqrt5)(2-\sqrt5)}\right]=\Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{4-5}\right] =\) \(\Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{-1}\right]=\Frac12(2+\sqrt5+2-\sqrt5) = \Frac12(4) = 2.~~\chec\)
+<p><strong>Check</strong>: \(\Frac{e^{\ds{\ln(2+\sqrt5)}} - e^{\ds{-\ln(2+\sqrt5)}}}2 = \Frac12\left[(2+\sqrt5)-\Frac1{2+\sqrt5}\right] = \Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{(2+\sqrt5)(2-\sqrt5)}\right]=\Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{4-5}\right] =\) \(\Frac12\left[(2+\sqrt5)-\Frac{2-\sqrt5}{-1}\right]=\Frac12(2+\sqrt5+2-\sqrt5) = \Frac12(4) = 2.~~\chec\)
 <br><br></p>
 
-<p><a name="6.88" class="goback" onclick="winhisback()"><strong>6.88</strong></a>)
-Given \(f(x) = \log_3(x + 5), g(x) = \log_3(x - 1)\)</p>
+<!--a name="6.88" class="goback" onclick="winhisback()">__6.88__</a>)
+Given $f(x) = \log_3(x + 5), g(x) = \log_3(x - 1)$
 
-<p><strong>a</strong>) Solve \(f(x) = 2.~\) What is that point on the graph of \(f\)?</p>
+__a__) Solve $f(x) = 2.~$ What is that point on the graph of $f$?
 
-<p><strong>Sln</strong>:</p>
+__Sln__:
 
-<p><strong>Check</strong>:
-<br></p>
+__Check__:
+<br>
 
-<p><strong>c</strong>) Solve \(f(x)=g(x).~\) Do the their graphs intersect, and if so, where?</p>
+__c__) Solve $f(x)=g(x).~$ Do the their graphs intersect, and if so, where?
 
-<p><strong>Sln</strong>:</p>
+__Sln__:
 
-<p><strong>Check</strong>:
-<br></p>
+__Check__:
+<br>
 
-<p><strong>e</strong>) Solve \((f-g)(x)=2\)</p>
+__e__) Solve $(f-g)(x)=2$
 
-<p><strong>Sln</strong>:</p>
+__Sln__:
 
-<p><strong>Check</strong>:
-<br><br></p>
+__Check__:
+<br><br>
 
-<p><a name="6.93" class="goback" onclick="winhisback()"><strong>6.93</strong></a>)
-<strong>a</strong>) Graph \(f(x) = 2^{x+1}\) and \(g(x) = 2^{-x+2}\) on the same Cartesian plane; <strong>b</strong>) shade the region bounded by \(f,g,\) and the \(y\)-axis (i.e., the line \(x=0\)); and <strong>c</strong>) solve \(f(x) = g(x)\) and label that point on the graph.</p>
+<a name="6.93" class="goback" onclick="winhisback()">__6.93__</a>)
+__a__) Graph $f(x) = 2^{x+1}$ and $g(x) = 2^{-x+2}$ on the same Cartesian plane; __b__) shade the region bounded by $f,g,$ and the $y$-axis (i.e., the line $x=0$); and __c__) solve $f(x) = g(x)$ and label that point on the graph.
 
-<p><strong>Sln</strong>:</p>
+__Sln__:
 
-<p><br><br></p>
+<br><br-->
 
 <p><a name="6.98" class="goback" onclick="winhisback()"><strong>6.98</strong></a>)
-Given the 2009 world population model \(P(t) = 6.78(1.0114)^{t-2009}\), \(P = \) world population in billions of people, \(t =\) year:</p>
+Given the 2009 world population model \(P(t) = 6.78(1.0114)^{\ds{(t-2009)}}\), \(P = \) world population in billions of people, \(t =\) year:</p>
 
 <p><strong>a</strong>) When will the world population be 8.7 billion people?</p>
 
-<p><strong>Sln</strong>: \(P(t) = 6.78(1.0114)^{t-2009} = 8.7 \implies (1.0114)^{t-2009} = \Frac{8.7}{6.78} \implies (t-2009)(\ln 1.0114) = \ln(8.7/6.78) \implies\) \(t = 2009 + \Frac1{\ln 1.0114}[\ln(8.7/6.78)] \doteq 2009 + 21.997 \doteq \box{2031}\)</p>
+<p><strong>Sln</strong>: \(P(t) = 6.78(1.0114)^{\ds{(t-2009)}} = 8.7 \implies (1.0114)^{\ds{(t-2009)}} = \Frac{8.7}{6.78} \implies (t-2009)(\ln 1.0114) = \ln(8.7/6.78) \implies\) \(t = 2009 + \Frac1{\ln 1.0114}[\ln(8.7/6.78)] \doteq 2009 + 21.997 \doteq \box{2031}\)</p>
 
-<p><strong>Check</strong>: \(\ds P(2031) = 6.78(1.0114)^{2031-2009} = 6.78(1.0114)^{22} \doteq 6.78(1.28323112) \doteq 8.70~~\chec\)
+<p><strong>Check</strong>: \(\ds P(2031) = 6.78(1.0114)^{\ds{(2031-2009)}} = 6.78(1.0114)^{\ds{22}} \doteq 6.78(1.28323112) \doteq 8.70~~\chec\)
 <br></p>
 
 <p><strong>b</strong>) When will it be 14 billion?</p>
 
 <p><strong>Sln</strong>: Skipping all the preliminaries: \(t = 2009 + \Frac1{\ln 1.0114}[\ln(14/6.78)] \doteq 2009 + 63.97 \doteq \box{2073}\)</p>
 
-<p><strong>Check</strong>: \(\ds P(2073) = 6.78(1.0114)^{2073-2009} = 6.78(1.0114)^{64} \doteq 6.78(2.06570716) \doteq 14.0~~\chec\)
+<p><strong>Check</strong>: \(\ds P(2073) = 6.78(1.0114)^{\ds{(2073-2009)}} = 6.78(1.0114)^{\ds{64}} \doteq 6.78(2.06570716) \doteq 14.0~~\chec\)
 <br><br></p>
 
 <h2>Section 7: Financial Models</h2>
@@ -670,8 +670,8 @@ Given the 2009 world population model \(P(t) = 6.78(1.0114)^{t-2009}\), \(P = \)
 <p><a name="8.8b" class="goback" onclick="winhisback()"><strong>8.8b</strong></a>)
 The population of a city follows an exponential law such that in 2008 the population was 900,000 and in 2010 the population was 800,000.&nbsp; Assuming the same model continues to hold, what will be the population in 2012?</p>
 
-<p><strong>Sln</strong>: Given that the population follows an exponential law, we may immediately write: \[P(t) = P_0 e^{r(t-t_0)} = 900 e^{r(t-2008)}\]
-where: \(P\) is the population (in thousands); \(t\) is the (calendar) year; and \(r\), the &quot;intrinsic growth rate&quot; (which we expect to be negative, since the population is declining) is to be determined.&nbsp; This we do using the the additional knowledge that \(P(2010) =800\) (thousand) \(= 900e^{r(2010-2008)} = 900e^{2r} \implies r = \Frac12\ln \Frac89 \doteq -0.0589.\)&nbsp; Therefore, \(P(2012) = 900e^{0.5\ln(8/9)(2012-2008)} = 900e^{2\ln(8/9)} = 900(e^{\ln(8/9)})^2 = 900\left(\Frac89\right)^2 = \box{\frac{6400}9 \doteq 711,000}\). </p>
+<p><strong>Sln</strong>: Given that the population follows an exponential law, we may immediately write: \[P(t) = P_0 e^{\ds{r(t-t_0)}} = 900 e^{\ds{r(t-2008)}}\]
+where: \(P\) is the population (in thousands); \(t\) is the (calendar) year; and \(r\), the &quot;intrinsic growth rate&quot; (which we expect to be negative, since the population is declining) is to be determined.&nbsp; This we do using the the additional knowledge that \(P(2010) =800\) (thousand) \(= 900e^{\ds{r(2010-2008)}} = 900e^{\ds{2r}} \implies r = \Frac12\ln \Frac89 \doteq -0.0589.\)&nbsp; Therefore, \(P(2012) = 900e^{\ds{0.5\ln(8/9)(2012-2008)}} = 900e^{\ds{2\ln(8/9)}} = 900\left(e^{\ds{\ln(8/9)}}\right)^2 = 900\left(\Frac89\right)^2 = \box{\frac{6400}9 \doteq 711,000}\) </p>
 
 <p><strong>Check</strong>: How do we &quot;check&quot; this result?&nbsp; Well, this is supposed to be the result assuming that the same exponential law continues to hold, so one way to check it is to use it&mdash;that is, the &quot;data point&quot; \(\left(2012, \Frac{6400}9\right)\)&mdash;instead of, say, \((2010, 800)\), to determine \(r\) and make sure that one gets the same value as before; doing this is left to the reader.</p>
 
