@@ -123,6 +123,10 @@ $~~~~~$Sections: <!--1. Linear Functions and Their Properties$~~~~~$2. Linear Mo
                [Chapter 5: Polynomial and Rational Functions](./Sullivan/C5/C5.html)<br>
 $~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$<!--2. Properties of Rational Functions$~~~~~$3. The Graph of a Rational Function$~~~~~$--><sp class="incomplete">4. Polynomial and Rational Inequalities$~~~~~$5. The Real Zeros of a Polynomial Function</sp><!--$~~~~~$ 6. Complex Zeros; Fundamental Theorem of Algebra-->.
             </ul>
+            <ul>
+               [Chapter 6: Exponential and Logarithmic Functions](./Sullivan/C6/C6.html)<br>
+$~~~~~$Sections: <sp class="incomplete">1. Composite Functions</sp>$~~~~~$<!--2. One-to-One Functions; Inverse Functions$~~~~~$3. Exponential Function$~~~~~$4. Logarithmic Functions$~~~~~$5. Properties of Logartithms$~~~~~$--><sp class="incomplete">6. Logarithmic and Exponential Equations</sp>$~~~~~$<!--7. Financial Models$~~~~~$--><sp class="incomplete">8. Exponential Growth and Decay; Newton’s Law [of Cooling]; Logistic Growth and Decay</sp><!--$~~~~~$9. Building Exponential, Logarithmic, and Logistic Models from Data-->.
+            </ul>
             <ul> Chapter 7 : Trigonometric Functions
                 <ul>[Part 1: Sections 1-4](./Sullivan/C7/C7P1.html)$~~~~~~~$[Part 2: Sections 5-8](./Sullivan/C7/C7P2.html)
                 </ul>
