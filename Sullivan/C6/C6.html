@@ -710,27 +710,27 @@ In a room of constant temperature 70&deg;F, a beer stein (mug) warms from an ini
 <p><a name="8.21" class="goback" onclick="winhisback()"><strong>8.21</strong></a>)
 How long must one wait before iodine-131 (half-life 8 days) decays to 10% of its initial value?</p>
 
-<p><strong>Sln</strong>: The required model may be written: \[P(t) = P_0\left(\Frac12\right)^{t/8}\]
+<p><strong>Sln</strong>: The required model may be written: \[P(t) = P_0\left(\Frac12\right)^{\ds{t/8}}\]
 where \(t\) is time elapsed (in days).&nbsp; We need to find \(t\) such that \(P(t)\) is 10% \(= \Frac1{10}\)-th of \(P_0\), i.e., we need to solve \(0.1P_0 = P_0\left(\Frac12\right)^{t/8} \implies 0.1 = \left(\Frac12\right)^{t/8}\) for \(t.\)&nbsp; Taking \(\log_2\) of both sides and using the identity \(\log \Frac1a = -\log a\) gives: \(-\log_2 10 = -\Frac t8 \implies \box{t = 8\log_2 10 \doteq 26.6\text{ days}}\)</p>
 
-<p><strong>Check</strong>: \(\ds (0.5)^{(26.6/8)} \doteq 0.10~~\chec\)
+<p><strong>Check</strong>: \(\ds (0.5)^{\ds{(26.6/8)}} \doteq 0.10~~\chec\)
 <br><br></p>
 
 <p><a name="8.24" class="goback" onclick="winhisback()"><strong>8.24</strong></a>)
-Given the logistic population model \[P(t) = \frac{500}{1+83.33e^{-0.162t}}\]</p>
+Given the logistic population model \[P(t) = \frac{500}{1+83.33e^{\ds{-0.162t}}}\]</p>
 
 <p><strong>a</strong>) Determine the carrying capacity of the environment.</p>
 
-<p><strong>Sln</strong>: When a logistic population model is in the form \(\Frac{A}{1+Be^{-rt}}\), the carrying capacity is simply \(A\), so the carrying capacity according to this model is simply \(\box{500 \text{ bald eagles}}\)
+<p><strong>Sln</strong>: When a logistic population model is in the form \(\Frac{A}{1+Be^{\ds{-rt}}}\), the carrying capacity is simply \(A\), so the carrying capacity according to this model is simply \(\box{500 \text{ bald eagles}}.\)
 <br><br></p>
 
 <p><strong>e</strong>) When will the population be half the carrying capacity?</p>
 
-<p><strong>Sln</strong>: We need to solve \(\Frac{500}{1+83.33e^{-0.162t}}=250 \implies 1+83.33e^{-0.162t} = \Frac{500}{250} = 2 \implies 83.33e^{-0.162t} = 1 \implies e^{0.162t} = 83.33 \implies\) </p>
+<p><strong>Sln</strong>: We need to solve \(\Frac{500}{1+83.33e^{\ds{-0.162t}}}=250 \implies 1+83.33e^{\ds{-0.162t}} = \Frac{500}{250} = 2 \implies 83.33e^{\ds{-0.162t}} = 1 \implies e^{\ds{0.162t}} = 83.33 \implies\) </p>
 
 <p>\(0.162t = \ln 83.33 \implies \box{t = \frac{\ln 83.33}{0.162} \doteq 27.3\text{ years}}\)</p>
 
-<p><strong>Check</strong>: \(P(27.3) = \Frac{500}{1+83.33e^{-0.162(27.3)}} = \Frac{500}{1+83.33e^{-4.4226}} \doteq \Frac{500}{1+83.33(0.012)} \doteq \Frac{500}{1+1.000} = 250~~\chec\)
+<p><strong>Check</strong>: \(P(27.3) = \Frac{500}{1+83.33e^{\ds{-0.162(27.3)}}} = \Frac{500}{1+83.33e^{\ds{-4.4226}}} \doteq \Frac{500}{1+83.33(0.012)} \doteq \Frac{500}{1+1.000} = 250~~\chec\)
 <br><br></p>
 
 <h2>Section 9: Building ELL Models from Data</h2>
