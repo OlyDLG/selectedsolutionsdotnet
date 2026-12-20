@@ -192,6 +192,8 @@ pre code, pre tt{ background-color:transparent; border:none; }
     <td><a href="#5.20">5.20</a></td>  
     <td><a href="#5.24">5.24</a></td>  
     <td><a href="#5.28">5.28</a></td>  
+    <td><a href="#5.32">5.32</a></td>  
+    <td><a href="#5.36">5.36</a></td>  
   </tr>
   <tr>
    <th colspan=10>Section 6: Logarithmic and Exponential Equations</th>
@@ -484,6 +486,11 @@ but, again, careful inspection reveals that it’s different in an essential way
 <p><strong>Sln</strong>: This one is a bit trickier yet: first, you have to recognize that this <strong><em>does not</em></strong> fit the form \(a^{\ds\log_a b}\) because \(e \ne e^2\); however, getting it into that form is still your best bet to simplify it.&nbsp; For that purpose, write the first \(e\) as \((e^2)^{1/2}\) so that \(e^{\ds\log_{e^2} 9}\) becomes \((e^2)^{\ds(1/2)\log_{e^2}9} = (e^2)^{\ds\log_{e^2} (9^{1/2})} = (e^2)^{\ds\log_{e^2} 3}\) which <strong><em>is</em></strong> of the form \(a^{\ds\log_a b}\) with \(a = e^2\) and \(b = 3\), so \((e^2)^{\ds\log_{e^2} 3} = \box{3}.\)
 <br><br></p>
 
+<p><a name="5.32" class="goback" onclick="winhisback()"><strong>5.32</strong></a>)</p>
+
+<p><strong>Sln</strong>:
+<br><br></p>
+
 <h2>Section 6: Logarithmic and Exponential Equations</h2>
 
 <p><strong>7</strong>, <strong>12</strong>, <strong>17</strong>, <strong>22</strong>, <strong>27</strong>, <strong>32</strong>) Solve the logarithmic equation, giving both the exact answer and, when the solution is irrational, rounded to the nearest thousandth.</p>
@@ -700,13 +707,14 @@ Given \(f(x) = \log_3(x + 5)\), \(g(x) = \log_3(x - 1)\)</p>
 <br><br></p>
 
 <p><a name="6.93" class="goback" onclick="winhisback()"><strong>6.93</strong></a>)
-<strong>a</strong>) Graph \(f(x) = 2^{x+1}\) and \(g(x) = 2^{-x+2}\) on the same Cartesian plane; <strong>b</strong>) shade the region bounded by \(f,g,\) and the \(y\)-axis (i.e., the line \(x=0\)); and <strong>c</strong>) solve \(f(x) = g(x)\) and label that point on the graph.</p>
+<strong>a</strong>) Graph \(f(x) = 2^{x+1}\) and \(g(x) = 2^{-x+2}\) in the same Cartesian plane; <strong>b</strong>) shade the region bounded by \(f,g,\) and the \(y\)-axis (i.e., the line \(x=0\)); and <strong>c</strong>) solve \(f(x) = g(x)\) and label that point on the graph.</p>
 
 <p><strong>Sln</strong>: <strong>c</strong>) \(f(x) = g(x) \implies 2^{x+1} = 2^{-x+2}\); take \(\log_2\) of both sides to give \(x + 1 = -x + 2 \implies 2x = 1 \implies \box{x = \frac12}.\)&nbsp; Check: \(2^{\ds{1/2 + 1}} = 2^{\ds{3/2}} = 2^{\ds{-1/2 + 2}}.~\chec\)&nbsp; Thus the point of intersection, plotted on the graph, is \(\box{\left(\frac12, 2^{3/2}\right)}.\)</p>
 
-<p><strong>a</strong>, <strong>b</strong>, <strong>c</strong>) <div class="qwimg"><img src="./Graphs/SullivanC6S6P93.png"></div></p>
-
-<p><br></p>
+<p><strong>a</strong>, <strong>b</strong>, <strong>c</strong>) Here is the required graph: 
+<div class="fwimg"><img src="./Graphs/SullivanC6S6P93.png"></div>
+The commands required to produce it in GeoGebra are in the left panel of the figure. 
+<br><br></p>
 
 <p><a name="6.98" class="goback" onclick="winhisback()"><strong>6.98</strong></a>)
 Given the 2009 world population model \(P(t) = 6.78(1.0114)^{\ds{(t-2009)}}\), \(P = \) world population in billions of people, \(t =\) year:</p>
