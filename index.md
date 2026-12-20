@@ -127,7 +127,7 @@ $~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$<!--2. Properties of R
             </ul>
             <ul>
                [Chapter 6: Exponential and Logarithmic Functions](./Sullivan/C6/C6.html)<br>
-$~~~~~$Sections: <sp class="incomplete">1. Composite Functions</sp>$~~~~~$<!--2. One-to-One Functions; Inverse Functions$~~~~~$3. Exponential Function$~~~~~$4. Logarithmic Functions$~~~~~$--><sp class="incomplete">5. Properties of Logartithms</sp>$~~~~~$<sp class="incomplete">6. Logarithmic and Exponential Equations</sp>$~~~~~$<!--7. Financial Models$~~~~~$--><sp class="incomplete">8. Exponential Growth and Decay; Newton’s Law [of Cooling]; Logistic Growth and Decay</sp><!--$~~~~~$9. Building Exponential, Logarithmic, and Logistic Models from Data-->.
+$~~~~~$Sections: <sp class="incomplete">1. Composite Functions</sp>$~~~~~$<!--2. One-to-One Functions; Inverse Functions$~~~~~$3. Exponential Function$~~~~~$4. Logarithmic Functions$~~~~~$--><sp class="incomplete">5. Properties of Logartithms</sp>$~~~~~$6. Logarithmic and Exponential Equations$~~~~~$<!--7. Financial Models$~~~~~$--><sp class="incomplete">8. Exponential Growth and Decay; Newton’s Law [of Cooling]; Logistic Growth and Decay</sp><!--$~~~~~$9. Building Exponential, Logarithmic, and Logistic Models from Data-->.
             </ul>
             <ul> Chapter 7 : Trigonometric Functions
                 <ul>[Part 1: Sections 1-4](./Sullivan/C7/C7P1.html)<br>
