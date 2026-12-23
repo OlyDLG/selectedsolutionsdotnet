@@ -87,7 +87,7 @@ pre code, pre tt{ background-color:transparent; border:none; }
 Section 1: Done (22 problems)
 Section 2: 13 stubs
 Section 3: 9 stubs
-Section 4: 12 done, 1 undone
+Section 4: Done (13 problems)
 Section 5: 8 done, 10 unstarted
 Section 6: 10 unstarted
 -->
@@ -225,7 +225,7 @@ Section 6: 10 unstarted
     <td><a href="#4.60">4.60</a></td>
     <td><a href="#4.66">4.66</a></td>
     <td><a href="#4.70">4.70</a></td>
-    <!--td><a href="#4.74">4.74</a></td-->
+    <td><a href="#4.74">4.74</a></td>
   </tr>
   <tr>
    <th colspan=10>Section 5: The Real Zeros of a Polynomial Function</th>
@@ -764,13 +764,25 @@ Determine algebraically where the graph of \(f(x) = x^4\) is below the graph of 
 
 <p><br></p>
 
-<!--a name="4.74" class="goback" onclick="winhisback()">__4.74__</a>)
+<p><a name="4.74" class="goback" onclick="winhisback()"><strong>4.74</strong></a>)
 How far along a straight line between the Earth and the moon does an object need to be for the gravitational force on it due to the moon to be greater than the gravitational force on it due to the Earth?&nbsp; Relevant info: the gravitational force between two objects is
-$$F = G\frac{m_1m_2}{r^2}$$
-where: $m_1, m_2$ are the masses of the two objects; $r$ is the distance between them; and $G = 6.6742 \times 10^{-11}$ N-m$^2$/kg$^2$; the mass of the Earth $m_E = 5.9742 \times 10^{24}$ kg; the mass of the moon $m_n = 7.349 \times 10^{22}$ kg; and the mean (i.e., average) distance between the Earth and the moon is $3.844 \times 10^5$ km.
- 
-__Sln__: 
-<br><br-->
+\[F = G\frac{m_1m_2}{r^2}\]
+where: \(m_1, m_2\) are the masses of the two objects; \(r\) is the distance between them; and \(G = 6.6742 \times 10^{-11}\) N-m\(^2\)/kg\(^2\); the mass of the Earth \(m_E = 5.9742 \times 10^{24}\) kg; the mass of the moon \(m_n = 7.349 \times 10^{22}\) kg; and the mean (i.e., average) distance between the Earth and the moon, \(d\), is \(3.844 \times 10^5\) km.</p>
+
+<p><strong>Sln</strong>: Here’s a diagram of the situation:</p>
+
+<div class="tqimg"><img src="./Graphs/SullivanC5S4P74.png"></div>
+
+<p>Let \(m\) be the mass of the object (denoted &quot;testmass&quot; in the diagram) and \(x\) be the distance between the center of the Earth and the object, so that \(d - x\) is the distance between the center of the moon and the object.&nbsp; We need to solve the inequality:
+\[G\frac{m_E m}{x^2} \lt G\frac{m_n m}{(d - x)^2}\]
+for \(x\).&nbsp; \(G\) and \(m\) cancel leaving \[\frac{m_E}{x^2} \lt \frac{m_n}{(d - x)^2} \implies \frac{(d-x)^2}{x^2} \lt \frac{m_n}{m_E}\]
+(how do we know we don’t need to flip the inequality?); \(\Frac{(d-x)^2}{x^2} = \left(\Frac{d - x}x\right)^2 = \left(\Frac dx - 1\right)^2 = \left(\Frac dx\right)^2 - 2\Frac dx + 1 \lt \Frac{m_n}{m_E} \implies\)
+\[\left(\frac dx\right)^2 - 2\frac dx + M \lt 0\]
+where \(M = 1 - \Frac{m_n}{m_E}\).&nbsp; Solving the corresponding equality yields:
+\[\frac dx = \frac{2 \pm (4 - 4M)^{1/2}}2 = 1 \pm \sqrt{1 - 1 + m_n/m_E} = 1 \pm \sqrt{m_n/m_E}\]
+Now, \(d \gt x \implies \Frac dx \gt 1 \implies\) we need the \(1 + \sqrt{m_n/m_E}\) solution \(\implies\)
+\[\box{x \gt \frac{d}{1 + \sqrt{m_n/m_E}} \doteq \frac{3.844 \times 10^5}{1 + \sqrt{(7.349 \times 10^{22})/(5.9742 \times 10^{24})}} \doteq 3.4602 \times 10^5\text{km} \doteq 90.0\%}\] of the way from the Earth to the moon (which one can readily confirm querying Google).
+<br><br></p>
 
 <h2>Section 5: The Real Zeros of a Polynomial Function</h2>
 

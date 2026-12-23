@@ -123,7 +123,7 @@ $~~~~~$Sections: <!--1. Linear Functions and Their Properties$~~~~~$2. Linear Mo
             </ul>
             <ul>
                [Chapter 5: Polynomial and Rational Functions](./Sullivan/C5/C5.html)<br>
-$~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$<!--2. Properties of Rational Functions$~~~~~$3. The Graph of a Rational Function$~~~~~$--><sp class="incomplete">4. Polynomial and Rational Inequalities$~~~~~$5. The Real Zeros of a Polynomial Function</sp><!--$~~~~~$ 6. Complex Zeros; Fundamental Theorem of Algebra-->.
+$~~~~~$Sections: 1. Polynomial Functions and Models$~~~~~$<!--2. Properties of Rational Functions$~~~~~$3. The Graph of a Rational Function$~~~~~$-->4. Polynomial and Rational Inequalities$~~~~~$<sp class="incomplete">5. The Real Zeros of a Polynomial Function</sp><!--$~~~~~$ 6. Complex Zeros; Fundamental Theorem of Algebra-->.
             </ul>
             <ul>
                [Chapter 6: Exponential and Logarithmic Functions](./Sullivan/C6/C6.html)<br>
