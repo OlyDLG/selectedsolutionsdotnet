@@ -88,7 +88,7 @@ Section 1: 22 problems entered, not started
 Section 2: 8 problems done, many more need to be added
 Section 3: 15 problems done, maybe add more
 Section 4: 8 problems entered, not started
-Section 5: 9 problems done, 2 problems entered
+Section 5: Done (11 problems)
 Section 6: 6 problems done, many more need to be added
 -->
 
@@ -226,8 +226,8 @@ Section 6: 6 problems done, many more need to be added
    <th colspan=11>Section 5: Graphing Techniques: Transformations</th>
   </tr>
   <tr>
-    <!--td><a href="#5.20">5.20</a></td>
-    <td><a href="#5.26">5.26</a></td-->
+    <td><a href="#5.20">5.20</a></td>
+    <td><a href="#5.26">5.26</a></td>
     <td><a href="#5.30">5.30</a></td>
     <td><a href="#5.38">5.38</a></td>
     <td><a href="#5.46">5.46</a></td>
@@ -756,18 +756,19 @@ __Sln__:
 
 <h2>Section 5: Graphing Techniques: Transformations</h2>
 
-<!--
-__20__ and __26__) Write the function whose graph is the graph of $y = x^3$, but is:
+<p><strong>20</strong> and <strong>26</strong>) Write the function whose graph is the graph of \(y = x^3\), but is:</p>
 
-<a name="5.20" class="goback" onclick="winhisback()">__20__</a>) Shifted to the left 4 units.
+<p><a name="5.20" class="goback" onclick="winhisback()"><strong>20</strong></a>) 
+Shifted to the left 4 units.</p>
 
-__Sln__:
-<br><br>
+<p><strong>Sln</strong>: The thing to remember about horizontal shifts and stretches is that they’re counterintuitive.&nbsp; For example, a shift to the left is a shift in the negative direction so intuition suggests that to achieve this transformation we’d want to subtract the shift, but that’s wrong.&nbsp; The reason is that to shift the function to the left means that whatever the function’s value is at \(x\), we want that function value to now happen, say, four units to the left of \(x\).&nbsp; But a function only &quot;sees&quot; its &quot;final&quot; input, not its initial input: if we want the value of the function at \(x = 0\) to now happen at \(x = -4\), we first have to <strong><em>add</em></strong> 4 to our initial input of \(-4\) to &quot;fool&quot; the function into thinking that its operating on \(0\), not \(-4\).&nbsp; Thus to shift the graph of \(y = x^3\) four units to the left, we <strong><em>add</em></strong> \(4\) to \(x\) before we take the cube: \(\box{f(x) = (x + 4)^3}\).
+<br><br></p>
 
-<a name="5.26" class="goback" onclick="winhisback()">__26__</a>) Horizontally stretched by a factor of 4.
+<p><a name="5.26" class="goback" onclick="winhisback()"><strong>26</strong></a>) 
+Horizontally stretched by a factor of \(4\).</p>
 
-__Sln__:
-<br><br-->
+<p><strong>Sln</strong>: Similarly, to stretch <strong><em>horizontally</em></strong> by a factor of four, we want the value of \(f\) at \(x = 1\), say, to not happen until \(x = 4\); so when we do get to \(4\), we need to fool the function into thinking we’ve only gotten to \(1\) by <strong><em>dividing</em></strong> the input by \(4\) before we evaluate the function (not multiplying by \(4\) as intuition would suggest, and as we would do to stretch the function <strong><em>vertically</em></strong>).&nbsp; Thus to horizontally stretch the graph of \(y = x^3\) by a factor of \(4\), we divide \(x\) by \(4\) before we take the cube: \(\box{f(x) = \left(\frac x4\right)^3}\). 
+<br><br></p>
 
 <p><a name="5.30" class="goback" onclick="winhisback()"><strong>30</strong></a>) 
 What function results from transforming \(y=\sqrt x\) by an &quot;up-shift&quot; of 2 units, followed by a reflection about the \(y\)&#8209;axis, followed by a &quot;left-shift&quot; of 3 units?</p>
