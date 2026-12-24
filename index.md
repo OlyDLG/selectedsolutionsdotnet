@@ -115,7 +115,7 @@ $~~~~~$Sections: 1. The Distance and Midpoint Formulas$~~~~~$2. Graphs of Equati
             </ul>
             <ul>
                [Chapter 3: Functions and Their Graphs](./Sullivan/C3/C3.html)<br>
-$~~~~~$Sections: <!--1. Functions$~~~~~$-->2. The Graph of a Function$~~~~~$3. Properties of Functions$~~~~~$<!--4. Library of Functions; Piecewise-defined Functions$~~~~~$--><sp class="incomplete">5. Graphing Techniques: Transformations</sp>$~~~~~$6. Mathematical Models: Building Functions.
+$~~~~~$Sections: <!--1. Functions$~~~~~$-->2. The Graph of a Function$~~~~~$3. Properties of Functions$~~~~~$<!--4. Library of Functions; Piecewise-defined Functions$~~~~~$-->5. Graphing Techniques: Transformations$~~~~~$6. Mathematical Models: Building Functions.
             </ul>
             <ul>
                [Chapter 4: Linear and Quadratic Functions](./Sullivan/C4/C4.html)<br>
