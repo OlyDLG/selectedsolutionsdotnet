@@ -119,7 +119,7 @@ $~~~~~$Sections: <!--1. Functions$~~~~~$-->2. The Graph of a Function$~~~~~$3. P
             </ul>
             <ul>
                [Chapter 4: Linear and Quadratic Functions](./Sullivan/C4/C4.html)<br>
-$~~~~~$Sections: <!--1. Linear Functions and Their Properties$~~~~~$2. Linear Models: Building Linear Functions from Data$~~~~~$-->3. Quadratic Functions and Their Properties$~~~~~$<!--4. Build Quadratic Models from Verbal Descriptions and from Data$~~~~~$--><sp class="incomplete">5. Inequalities Involving Quadratic Functions</sp>.
+$~~~~~$Sections: <!--1. Linear Functions and Their Properties$~~~~~$2. Linear Models: Building Linear Functions from Data$~~~~~$-->3. Quadratic Functions and Their Properties$~~~~~$<!--4. Build Quadratic Models from Verbal Descriptions and from Data$~~~~~$-->5. Inequalities Involving Quadratic Functions.
             </ul>
             <ul>
                [Chapter 5: Polynomial and Rational Functions](./Sullivan/C5/C5.html)<br>
@@ -137,10 +137,10 @@ $~~~~~$Sections: 1. Angles and Their Measure$~~~~~$2. Right Angle Trigonometry$~
 $~~~~~$Sections: 5. Unit Circle Approach; Properties of the Trigonometric Functions$~~~~~$6. Graphs of the Sine and Cosine Functions$~~~~~$7. Graphs of the Tangent, Cotangent, Cosecant, and Secant Functions$~~~~~$8. Phase Shift; Sinusoidal Curve Fitting.
                 </ul>
             </ul>
-            <ul>
-               Chapter 8: Analytic Trigonometry<!--(./Sullivan/C8/C8.html)--><br>
+            <!--ul>
+               Chapter 8: Analytic Trigonometry(./Sullivan/C8/C8.html)<br>
 $~~~~~$Sections: <sp class="incomplete">1. The Inverse Sine, Cosine, and Tangent Functions$~~~~~$2. The Inverse Trigonometric Functions (Continued)$~~~~~$3. Trigonometric Equations$~~~~~$4. Trigonometric Identities$~~~~~$5. Sum and Difference Formulas$~~~~~$6. Double-angle and Half-angle Formulas$~~~~~$7. Product-to-Sum and Sum-to-Product Formulas.</sp>
-            </ul>
+            </ul-->
             <ul>
                [Chapter 9: Applications of Trigonometric Functions](./Sullivan/C9/C9.html)<br>
 $~~~~~$Sections: 1. Applications Involving Right Triangles$~~~~~$2. The Law of Sines$~~~~~$3. The Law of Cosines$~~~~~$4. Area of a Triangle$~~~~~$5. Simple Harmonic Motion; Damped Motion; Combining Waves.
