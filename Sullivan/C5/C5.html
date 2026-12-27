@@ -85,10 +85,10 @@ pre code, pre tt{ background-color:transparent; border:none; }
 </head>
 <body><!-- Section Status
 Section 1: Done (22 problems)
-Section 2: 1 done, 10 Entered
+Section 2: 11 entered, 2 done
 Section 3: 8 Entered
 Section 4: Done (13 problems)
-Section 5: 9 Done, 9 Entered
+Section 5: 18 entered, 9 done
 Section 6: 10 Entered
 -->
 
@@ -113,6 +113,7 @@ Section 6: 10 Entered
 \definecolor{black}{RGB}{0,0,0}
 \newcommand{\ds}{\displaystyle}
 \newcommand{\Frac}{\displaystyle \frac}
+\newcommand{\rarrow}{\rightarrow}
 \newcommand{\box}{\boxed}
 \newcommand{\chec}{\checkmark}
 \newcommand{\blksq}{\blacksquare}
@@ -178,8 +179,8 @@ Section 6: 10 Entered
   </tr>
   <tr>
     <td><a href="#2.10">2.10</a></td>
-    <!--td><a href="#2.12">2.12</a></td>
-    <td><a href="#2.18">2.18</a></td>
+    <td><a href="#2.12">2.12</a></td>
+    <!--td><a href="#2.18">2.18</a></td>
     <td><a href="#2.20">2.20</a></td>
     <td><a href="#2.22">2.22</a></td>
     <td><a href="#2.24">2.24</a></td>
@@ -542,14 +543,18 @@ The graph of a polynomial function is always smooth and continuous.&nbsp; Name a
 <p><strong>Sln</strong>: \(\box{\text{False}}\): vertical asymptotes occur at <strong><em>specific, finite</em></strong> values of the function input where the function is <strong><em>undefined</em></strong>, specifically because the <strong><em>function output becomes unbounded</em></strong>, i.e., &quot;approaches \(\pm\infty\)&quot;; because the function is undefined where the vertical asymptote occurs, the function can’t have a point in common with the asymptote, i.e., it can’t intersect such an asymptote.&nbsp; (This is in contrast to the situation for horizontal and oblique asymptotes, which characterize the behavior of a function as the function <strong><em>input</em></strong> becomes unbounded, but says nothing about any specific, finite value of the input, thus the existence of one or more points where a function intersects such asymptotes is not precluded.)
 <br><br></p>
 
-<!--a name="2.12" class="goback" onclick="winhisback()">__2.12__</a>)
-___True or False___$~~~$If the degree of the numerator of a rational function equals the degree of the denominator, then the
-ratio of those polynomials’ leading coefficients determines the value of the horizontal asymptote.
+<p><a name="2.12" class="goback" onclick="winhisback()"><strong>2.12</strong></a>)
+<strong><em>True or False</em></strong>\(~~~\)If the degree of the numerator of a rational function equals the degree of the denominator, then the
+ratio of those polynomials’ leading coefficients determines the value of the horizontal asymptote.</p>
 
-__Sln__:
-<br><br>
+<p><strong>Sln</strong>: \(\box{\text{True}}\): heuristic (informal) proof: given a rational function</p>
 
-__18__, __20__, __22__, __24__) Find the (natural) domain of the given rational function.
+<p>\[R(x) = \frac{P(x)}{Q(x)} = \frac{p_nx^n + p_{n-1}x^{n-1} + \dots + p_1x + p_0}{q_nx^n + q_{n-1}x^{n-1} + \dots + q_1x + q_0},\]</p>
+
+<p>\(P, Q\) written in standard form with \(p_n\) and \(q_n \ne 0\), which implies that \(P, Q\) are of the same degree, the asymptotic behavior of \(R\) is what the function values approach as \(|x|\) increases without bound, i.e., as |x| &quot;goes to \(\infty\).&quot;&nbsp; Now, as \(|x| \rarrow \infty\), the relative sizes of the polynomial coefficients doesn’t matter: <strong><em>eventually</em></strong> \(p_{n-1}x^{n-1} + \dots + p_0\) will be <strong><em>effectively negligible</em></strong> in comparison to \(p_nx^n\) and \(q_{n-1}x^{n-1} + \dots + q_0\) will be effectively negligible in comparison to \(q_nx^n\) (\(|x|\) may have to get really, <strong>REALLY</strong> large for this to happen, but eventually it will happen).&nbsp; In other words, as \(|x| \rarrow \infty\), <strong><em>in comparison to</em></strong> \(p_nx^n\), \(p_{n-1}x^{n-1} + \dots + p_0\) becomes effectively \(0\), and similarly for \(Q(x)\).&nbsp; So as \(|x| \rarrow \infty\), the approximation \(R(x) \approx \Frac{p_n\cancel{x^n}}{q_n\cancel{x^n}} = \frac{p_n}{q_n}\) becomes an ever-better approximation for the value of \(R(x)\), and consequently the graph of \(R\) gets closer and closer to the horizontal line \(y = \Frac{p_n}{q_n}.~~\blksq\)
+<br><br></p>
+
+<!--__18__, __20__, __22__, __24__) Find the (natural) domain of the given rational function.
 
 <a name="2.18" class="goback" onclick="winhisback()">__2.18__</a>)
 $Q(x) = \Frac{-x(1 - x)}{3x^2 + 5x - 2}$
