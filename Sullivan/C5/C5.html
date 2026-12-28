@@ -86,7 +86,7 @@ pre code, pre tt{ background-color:transparent; border:none; }
 <body><!-- Section Status
 Section 1: Done (22 problems)
 Section 2: Done (11 problems)
-Section 3: 8 Entered
+Section 3: 8 Entered, 7 started
 Section 4: Done (13 problems)
 Section 5: 18 entered, 9 done
 Section 6: 10 Entered
@@ -114,6 +114,7 @@ Section 6: 10 Entered
 \newcommand{\ds}{\displaystyle}
 \newcommand{\Frac}{\displaystyle \frac}
 \newcommand{\rarrow}{\rightarrow}
+\newcommand{\bslsh}{\backslash}
 \newcommand{\box}{\boxed}
 \newcommand{\chec}{\checkmark}
 \newcommand{\blksq}{\blacksquare}
@@ -194,14 +195,14 @@ Section 6: 10 Entered
    <th colspan=10>Section 3: The Graph of a Rational Function</th>
   </tr>
   <tr>
-    <!--td><a href="#3.8">3.8</a></td>
+    <td><a href="#3.8">3.8</a></td>
     <td><a href="#3.14">3.14</a></td>
     <td><a href="#3.20">3.20</a></td>
     <td><a href="#3.26">3.26</a></td>
     <td><a href="#3.32">3.32</a></td>
     <td><a href="#3.38">3.38</a></td>
     <td><a href="#3.44">3.44</a></td>
-    <td><a href="#3.54">3.54</a></td-->
+    <!--td><a href="#3.54">3.54</a></td-->
   </tr>
   <tr>
    <th colspan=10>Section 4: Polynomial and Rational Inequalities</th>
@@ -649,53 +650,157 @@ Can the graph of a rational function have both a horizontal and an oblique asymp
 
 <h2>Section 3: The Graph of a Rational Function</h2>
 
-<!--
-__8__, __14__, __20__, __26__, __32__, __38__, __44__) Analyze the graph of the given rational function using the eight step process given in the text:
-__a__) factor the numerator and denominator, and find the domain; __b__) write it in lowest terms; __c__) locate the intercepts and determine the behavior of the graph near each $x$-intercept; __d__) determine the vertical asymptotes, graphing them using a dashed line; __e__) determine the horizontal or oblique asymptote, if any; determine points, if any, at which the graph intersects this asymptote; graph the asymptote using a dashed line, and plot and label any points at which the graph intersects this asymptote; __f__) use the zeros of the numerator and denominator to divide the $x$-axis into intervals, determine where the graph is above or below the $x$-axis by choosing a number in each interval and evaluating the function there, and plot and label the points found; __g__) analyze the behavior of the graph near each asymptote and indicate this behavior on the graph; __h__) use these results to produce the graph (or, in our case, since we’re using GeoGebra to produce the graph, to label the graph).
+<p><strong>8</strong>, <strong>14</strong>, <strong>20</strong>, <strong>26</strong>, <strong>32</strong>, <strong>38</strong>, <strong>44</strong>) Analyze the graph of the given rational function using the eight step process given in the text:
+<strong>a</strong>) factor the numerator and denominator, and find the domain; <strong>b</strong>) write it in lowest terms; <strong>c</strong>) locate the intercepts and determine the behavior of the graph near each \(x\)-intercept; <strong>d</strong>) determine the vertical asymptotes, graphing them using a dashed line; <strong>e</strong>) determine the horizontal or oblique asymptote, if any; determine points, if any, at which the graph intersects this asymptote; graph the asymptote using a dashed line, and plot and label any points at which the graph intersects this asymptote; <strong>f</strong>) use the zeros of the numerator and denominator to divide the \(x\)-axis into intervals, determine where the graph is above or below the \(x\)-axis by choosing a number in each interval and evaluating the function there, and plot and label the points found; <strong>g</strong>) analyze the behavior of the graph near each asymptote and indicate this behavior on the graph; <strong>h</strong>) use these results to produce the graph (or, in our case, since we’re using GeoGebra to produce the graph, to label the graph).</p>
 
-<a name="3.8" class="goback" onclick="winhisback()">__3.8__</a>)
-$R(x) = \Frac{x}{(x-1)(x+2)}$
+<p><a name="3.8" class="goback" onclick="winhisback()"><strong>3.8</strong></a>)
+\(R(x) = \Frac{x}{(x - 1)(x + 2)}\)</p>
 
-__Sln__:
-<br><br>
+<p><strong>Sln</strong>: <strong>a</strong>) The numerator and denominator are already factored; the domain is \(\box{\{x: x \in \mathbb{R}, x \ne -2, 1\} = \mathbb{R}\bslsh\{-2,1\}}\).</p>
 
-<a name="3.14" class="goback" onclick="winhisback()">__3.14__</a>)
-$Q(x) = \Frac{x^4-1}{x^2-4}$
+<p><strong>b</strong>)</p>
 
-__Sln__:
-<br><br>
+<p><strong>c</strong>)</p>
 
-<a name="3.20" class="goback" onclick="winhisback()">__3.20__</a>)
-$G(x) = \Frac{3x}{x^2 - 1}$
+<p><strong>d</strong>)</p>
 
-__Sln__:
-<br><br>
+<p><strong>e</strong>)</p>
 
-<a name="3.26" class="goback" onclick="winhisback()">__3.26__</a>)
-$F(x) = \Frac{x^2 + 3x + 2}{x - 1}$
+<p><strong>f</strong>)</p>
 
-__Sln__:
-<br><br>
+<p><strong>g</strong>)</p>
 
-<a name="3.32" class="goback" onclick="winhisback()">__3.32__</a>)
-$R(x) = \Frac{(x - 1)(x + 2)(x - 3)}{x(x - 4)^2}$
+<p><strong>h</strong>)</p>
 
-__Sln__:
-<br><br>
+<p><br></p>
 
-<a name="3.38" class="goback" onclick="winhisback()">__3.38__</a>)
-$R(x) = \Frac{x^2 + x - 30}{x + 6}$
+<p><a name="3.14" class="goback" onclick="winhisback()"><strong>3.14</strong></a>)
+\(Q(x) = \Frac{x^4 - 1}{x^2 - 4}\)</p>
 
-__Sln__:
-<br><br>
+<p><strong>Sln</strong>: <strong>a</strong>) \(x^4 - 1 = (x^2 - 1)(x^2 + 1) = \box{(x - 1)(x + 1)(x^2 + 1)}\), \(x^2 - 4 = \box{(x - 2)(x + 2)}\); the domain is \(\box{\mathbb{R}\bslsh\{\pm2\}}\).</p>
 
-<a name="3.44" class="goback" onclick="winhisback()">__3.44__</a>)
-$f(x) = 2x + \Frac9{x^3}$
+<p><strong>b</strong>)</p>
 
-__Sln__:
-<br><br>
+<p><strong>c</strong>)</p>
 
-<a name="3.54" class="goback" onclick="winhisback()">__3.54__</a>)
+<p><strong>d</strong>)</p>
+
+<p><strong>e</strong>)</p>
+
+<p><strong>f</strong>)</p>
+
+<p><strong>g</strong>)</p>
+
+<p><strong>h</strong>)</p>
+
+<p><br></p>
+
+<p><a name="3.20" class="goback" onclick="winhisback()"><strong>3.20</strong></a>)
+\(G(x) = \Frac{3x}{x^2 - 1}\)</p>
+
+<p><strong>Sln</strong>: <strong>a</strong>) \(3x\) is already factored, \(x^2 - 1 = \box{(x - 1)(x + 1)}\); the domain is \(\box{\mathbb{R}\bslsh\{\pm1\}}\).</p>
+
+<p><strong>b</strong>)</p>
+
+<p><strong>c</strong>)</p>
+
+<p><strong>d</strong>)</p>
+
+<p><strong>e</strong>)</p>
+
+<p><strong>f</strong>)</p>
+
+<p><strong>g</strong>)</p>
+
+<p><strong>h</strong>)</p>
+
+<p><br></p>
+
+<p><a name="3.26" class="goback" onclick="winhisback()"><strong>3.26</strong></a>)
+\(F(x) = \Frac{x^2 + 3x + 2}{x - 1}\)</p>
+
+<p><strong>Sln</strong>: <strong>a</strong>) \(x^2 + 3x + 2 = \box{(x + 1)(x + 2)}\), \(x - 1\) is already factored; the domain is \(\box{\mathbb{R}\bslsh\{1\}}\).</p>
+
+<p><strong>b</strong>)</p>
+
+<p><strong>c</strong>)</p>
+
+<p><strong>d</strong>)</p>
+
+<p><strong>e</strong>)</p>
+
+<p><strong>f</strong>)</p>
+
+<p><strong>g</strong>)</p>
+
+<p><strong>h</strong>)</p>
+
+<p><br></p>
+
+<p><a name="3.32" class="goback" onclick="winhisback()"><strong>3.32</strong></a>)
+\(R(x) = \Frac{(x - 1)(x + 2)(x - 3)}{x(x - 4)^2}\)</p>
+
+<p><strong>Sln</strong>: <strong>a</strong>) Both the numerator and the denominator are already factored; the domain is \(\box{\mathbb{R}\bslsh\{0, 4\}}\).</p>
+
+<p><strong>b</strong>)</p>
+
+<p><strong>c</strong>)</p>
+
+<p><strong>d</strong>)</p>
+
+<p><strong>e</strong>)</p>
+
+<p><strong>f</strong>)</p>
+
+<p><strong>g</strong>)</p>
+
+<p><strong>h</strong>)</p>
+
+<p><br></p>
+
+<p><a name="3.38" class="goback" onclick="winhisback()"><strong>3.38</strong></a>)
+\(R(x) = \Frac{x^2 + x - 30}{x + 6}\)</p>
+
+<p><strong>Sln</strong>: <strong>a</strong>) \(x^2 + x - 30 = \box{(x - 5)(x + 6)}\), \(x + 6\) is already factored; the domain is \(\box{\mathbb{R}\bslsh\{-6\}}\).</p>
+
+<p><strong>b</strong>)</p>
+
+<p><strong>c</strong>)</p>
+
+<p><strong>d</strong>)</p>
+
+<p><strong>e</strong>)</p>
+
+<p><strong>f</strong>)</p>
+
+<p><strong>g</strong>)</p>
+
+<p><strong>h</strong>)</p>
+
+<p><br></p>
+
+<p><a name="3.44" class="goback" onclick="winhisback()"><strong>3.44</strong></a>)
+\(f(x) = 2x + \Frac9{x^3}\)</p>
+
+<p><strong>Sln</strong>: <strong>a</strong>) \(2x + \Frac9{x^3} = \Frac{2x^4 + 9}{x^3}\): x<sup>3</sup> is already factored and so is \(2x^4 + 9\) because it is irreducible over \(\mathbb{R}\) (how do we know?); the domain is \(\box{\mathbb{R}\bslsh\{0\}}\).</p>
+
+<p><strong>b</strong>)</p>
+
+<p><strong>c</strong>)</p>
+
+<p><strong>d</strong>)</p>
+
+<p><strong>e</strong>)</p>
+
+<p><strong>f</strong>)</p>
+
+<p><strong>g</strong>)</p>
+
+<p><strong>h</strong>)</p>
+
+<p><br></p>
+
+<!--a name="3.54" class="goback" onclick="winhisback()">__3.54__</a>)
 __Minimizing Surface Area__$~~~$An open (five-faced) rectilinear box with a square base of edge length $x$ inches and height $y$ inches is to have a volume of $5000$ cubic inches.&nbsp; __a__) Express the surface area $S$ of the box as a function of $x$; __b__) use a graphing utility to graph $S(x)$; __c__) what is the minimum amount of cardboard that can be used to construct the box; __d__) what are the dimensions of the box that minimize the surface area; __e__) why would one want to minimize $S$?
 
 __Sln__:
