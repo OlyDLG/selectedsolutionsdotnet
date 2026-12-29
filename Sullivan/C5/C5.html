@@ -115,6 +115,7 @@ Section 6: 10 Entered
 \newcommand{\Frac}{\displaystyle \frac}
 \newcommand{\rarrow}{\rightarrow}
 \newcommand{\bslsh}{\backslash}
+\newcommand{\ncap}{\cap\!\!\!\!\diagup}
 \newcommand{\box}{\boxed}
 \newcommand{\chec}{\checkmark}
 \newcommand{\blksq}{\blacksquare}
@@ -666,9 +667,17 @@ Can the graph of a rational function have both a horizontal and an oblique asymp
 
 <p><strong>e</strong>) The degree of the numerator, \(1\), is less than the degree of the denominator, \(2\), so the horizontal asymptote is \(\box{y = 0}\), which \(R\) &quot;intersects&quot; at the origin, \(\box{(0,0)}\).</p>
 
-<p><strong>f</strong>)</p>
+<p><strong>f</strong>)<br>
+ \(\begin{array}{r|c|c|c|c}
+\text{Interval} &amp; (-\infty, -2) &amp; (-2, 0) &amp; (0, 1) &amp; (1,\infty) \\
+x &amp; -4 &amp; -1 &amp; 0.5 &amp; 2 \\
+R(x) &amp; -0.4 &amp; 0.5 &amp; -0.4 &amp; 0.5 \\
+\text{Above/below }x\text{-axis} &amp; \text{below} &amp; \text{above} &amp; \text{below} &amp; \text{above} \\
+\text{Point on graph} &amp; (-4, -0.4) &amp; (-1, 0.5) &amp; (0.5, -0.4) &amp; (2, 0.5)
+\end{array}
+\)</p>
 
-<p><strong>g</strong>)</p>
+<p><strong>g</strong>) Since \(R(-4) \lt 0\) and R doesn’t intersect (\(\ncap\)) \(y = 0\) on the interval \((-\infty, -2)\), the graph of \(R\) approaches the asymptote \(y = 0\) from below as \(x \rarrow -\infty\) and \(R \rarrow -\infty\) as \(x \rarrow -2\) from below; since \(R(-1) \gt 0\) and \(\ncap y = 0\) on \((-2, -1)\), \(R \rarrow \infty\) as \(x \rarrow -2\) from above; since \(R(0.5) \lt 0\) and \(\ncap y = 0\) on \((0.5, 1)\), \(R \rarrow -\infty\) as \(x \rarrow 1\) from below; since \(R(2) \gt 0\) and \(\ncap y = 0\) on \((1, \infty)\), \(R \rarrow \infty\) as \(x \rarrow 1\) from above, and \(R \rarrow 0\) from above as \(x \rarrow \infty\).</p>
 
 <p><strong>h</strong>) Here’s the labeled graph:
 <div class="fwimg"><img src="./Graphs/SullivanC5S3P8.png"></div>
