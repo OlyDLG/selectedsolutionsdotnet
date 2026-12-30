@@ -659,7 +659,7 @@ Can the graph of a rational function have both a horizontal and an oblique asymp
 
 <p><strong>Sln</strong>: <strong>a</strong>) The numerator and denominator are already factored; the domain is \(\box{\{x: x \in \mathbb{R}, x \ne -2, 1\} = \mathbb{R}\bslsh\{-2,1\}}\).</p>
 
-<p><strong>b</strong>) \(R(x)\) is already in lowest terms.</p>
+<p><strong>b</strong>) \(R(x)\) is already in lowest terms because the numerator and denominator have no common factors.</p>
 
 <p><strong>c</strong>) \(R(x) = 0\) at \(x = 0\), and only there, so \(\box{(0, 0)}\) is both the \(y\)-intercept and the only \(x\)-intercept; near \(x = 0\), \(R \approx \Frac{x}{(0 - 1)(0 + 2)} = -\frac x2\), so \(R\) has a &quot;shallow,&quot; negative slope through \((0,0)\).</p>
 
@@ -672,7 +672,7 @@ Can the graph of a rational function have both a horizontal and an oblique asymp
 \text{Interval} &amp; (-\infty, -2) &amp; (-2, 0) &amp; (0, 1) &amp; (1,\infty) \\
 x &amp; -4 &amp; -1 &amp; 0.5 &amp; 2 \\
 R(x) &amp; -0.4 &amp; 0.5 &amp; -0.4 &amp; 0.5 \\
-\text{Above/below }x\text{-axis} &amp; \text{below} &amp; \text{above} &amp; \text{below} &amp; \text{above} \\
+\text{Above/below }y = 0 &amp; \text{below} &amp; \text{above} &amp; \text{below} &amp; \text{above} \\
 \text{Point on graph} &amp; (-4, -0.4) &amp; (-1, 0.5) &amp; (0.5, -0.4) &amp; (2, 0.5)
 \end{array}
 \)</p>
@@ -688,20 +688,29 @@ R(x) &amp; -0.4 &amp; 0.5 &amp; -0.4 &amp; 0.5 \\
 
 <p><strong>Sln</strong>: <strong>a</strong>) \(x^4 - 1 = (x^2 - 1)(x^2 + 1) = \box{(x - 1)(x + 1)(x^2 + 1)}\), \(x^2 - 4 = \box{(x - 2)(x + 2)}\); the domain is \(\box{\mathbb{R}\bslsh\{\pm2\}}\).</p>
 
-<p><strong>b</strong>) \(Q(x)\) is already in lowest terms.</p>
+<p><strong>b</strong>) \(Q(x)\) is already in lowest terms because the numerator and denominator have no common factors.</p>
 
 <p><strong>c</strong>) \(Q(0) = \Frac{-1}{-4} = \Frac14 \implies\) the \(y\)-intercept is \(\box{\left(0, \frac14\right)}\), \(Q(x) = 0\) at \(x = \pm1 \implies \box{(-1, 0), (1, 0)}\) are the \(x\)-intercepts; near \(x = -1\), \(Q \approx \Frac{(x + 1)(-1 - 1)((-1)^2 + 1)}{(-1)^2 - 4} = \Frac{4}{3}(x + 1)\) so \(Q\) has a &quot;moderate,&quot; positive slope through \((-1, 0)\), and near \(x = 1\), \(Q \approx \Frac{(1+1)(x - 1)(1^2 + 1)}{1^2 - 4} = -\Frac43(x - 1)\) so \(Q\) has a moderate negative slope though \((1,0)\).</p>
 
-<p><strong>d</strong>) \(\box{x = -2\text{ and }x = 2}\).</p>
+<p><strong>d</strong>) \(\box{x = -2\text{ and }x = 2}\) are the vertical asymptotes.</p>
 
-<p><strong>e</strong>) The degree of the numerator is \(2\) more than the degree of the denominator so \(Q\) has a parabolic oblique asymptote, determined using long-division (details left for the reader), yielding \(\box{x^2 + 4}\).</p>
+<p><strong>e</strong>) The degree of the numerator is \(2\) more than the degree of the denominator so \(Q\) has a parabolic oblique asymptote, \(y_a\), determined using long-division (details left for the reader), yielding \(\box{y_a = x^2 + 4}\); solving \(\Frac{x^4 - 1}{x^2 - 4} = x^2 + 4 \implies x^4 - 1 = (x^2 - 4)(x^2 + 4)\) (excluding \(x = \pm 2\) since we already know what \(Q\) does there) \(\implies \cancel{x^4} - 1 = \cancel{x^4} - 16 \implies -1 = -16\) which is false for all \(x\) so \(Q\) never intersects \(y_a\).</p>
 
-<p><strong>f</strong>)</p>
+<p><strong>f</strong>) For this analysis, since the oblique asymptote is \(y_a(x) = x^2 +4\), this is what we need to compare \(Q(x)\) to:<br>
+ \(\begin{array}{r|c|c|c}
+\text{Interval} &amp; (-\infty, -2) &amp; (-2, 2) &amp; (2,\infty) \\
+x &amp; -3 &amp; 0 &amp; 3 \\
+Q(x) &amp; 16 &amp; 0.25 &amp; 16 \\
+\text{Point on graph} &amp; (-3, 16) &amp; (0, 0.25) &amp; (3, 16) \\
+y_a(x) &amp; 13 &amp; 4 &amp; 13 \\
+\text{Above/below }y_a &amp; \text{above} &amp; \text{below} &amp; \text{above} 
+\end{array}
+\)</p>
 
-<p><strong>g</strong>)</p>
+<p><strong>g</strong>) Since \(Q(-3) \gt y_a(-3)\) and \(Q\) \(\ncap y_a\) anywhere, \(Q \rarrow y_a\) from above as \(x \rarrow -\infty\), and \(Q \rarrow \infty\) as \(x \rarrow -2\) from the left (the latter result follows from the fact that, since \(y_a \gt 0\) for all \(x\), in order for \(Q \rarrow -\infty\) as \(x \rarrow -2\) from the left, it would have to intersect \(y_a\) somewhere in \((-\infty, -2)\) and we’ve established that \(Q\) never intersects \(y_a\)); since \(Q(0) &lt; y_a(0)\) and \(Q\) \(\ncap y_a\), \(Q \rarrow -\infty\) as \(x \rarrow -2\) from the right, and as \(x \rarrow 2\) from the left (again, this follows from the fact that for \(Q\) to behave in the opposite fashion for either of these limits, it would have to intersect \(y_a\) for some \(x\)); and since \(Q(3) \gt y_a(3)\) and \(Q\) \(\ncap y_a\), \(Q \rarrow \infty\) as \(x \rarrow 2\) from the right, and \(Q \rarrow y_a\) from above as \(x \rarrow \infty\).  </p>
 
 <p><strong>h</strong>) Here’s the labeled graph:
-<div class="feimg"><img src="./Graphs/SullivanC5S3P14.png"></div>
+<div class="fwimg"><img src="./Graphs/SullivanC5S3P14.png"></div>
 <br></p>
 
 <p><a name="3.20" class="goback" onclick="winhisback()"><strong>3.20</strong></a>)
