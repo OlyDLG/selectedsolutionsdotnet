@@ -89,7 +89,7 @@ Section 2: Done (11 problems)
 Section 3: Done (8 problems)
 Section 4: Done (13 problems)
 Section 5: 18 entered, 13 done
-Section 6: 10 entered, 4 done
+Section 6: 10 entered, 7 done
 -->
 
 <script>
@@ -260,10 +260,10 @@ Section 6: 10 entered, 4 done
     <td><a href="#6.22">6.22</a></td>
     <!--td><a href="#6.26">6.26</a></td>
     <td><a href="#6.28">6.28</a></td>
-    <td><a href="#6.30">6.30</a></td>
+    <td><a href="#6.30">6.30</a></td-->
     <td><a href="#6.32">6.32</a></td>
     <td><a href="#6.36">6.36</a></td>
-    <td><a href="#6.40">6.40</a></td-->
+    <td><a href="#6.40">6.40</a></td>
   </tr>
 </table>
 </div>
@@ -1230,27 +1230,42 @@ __Sln__:
 $g(x) = 2x^5 - 3x^4 - 5x^3 - 15x^2 - 207x + 108$; zero: $3i$
 
 __Sln__:
-<br><br>
-
-__32__, __36__, __40__) Find all the zeros of each polynomial function and write $f$ in factored form.
-
-<a name="6.32" class="goback" onclick="winhisback()">__6.32__</a>)
-$f(x) = x^4 - 1$
-
-__Sln__:
-<br><br>
-
-<a name="6.36" class="goback" onclick="winhisback()">__6.36__</a>)
-$f(x) = x^4 + 13x^2 + 36$
-
-__Sln__:
-<br><br>
-
-<a name="6.40" class="goback" onclick="winhisback()">__6.40__</a>)
-$f(x) = 2x^4 + x^3 - 35x^2 - 113x + 65$
-
-__Sln__:
 <br><br-->
+
+<p><strong>32</strong>, <strong>36</strong>, <strong>40</strong>) Find all the zeros of each polynomial function and write \(f\) in factored form.</p>
+
+<p><a name="6.32" class="goback" onclick="winhisback()"><strong>6.32</strong></a>)
+\(f(x) = x^4 - 1\)</p>
+
+<p><strong>Sln</strong>: \(f(x) = x^4 - 1 = (x^2 - 1)(x^2 + 1) = (x - 1)(x + 1)(x^2 - (i^2)) = \box{(x - 1)(x + 1)(x - i)(x + i)} \implies\) the zeros are \(\box{\pm1, \pm i}\).&nbsp; (Check left to the reader.)
+<br><br></p>
+
+<p><a name="6.36" class="goback" onclick="winhisback()"><strong>6.36</strong></a>)
+\(f(x) = x^4 + 13x^2 + 36\)</p>
+
+<p><strong>Sln</strong>: This is quadratic-in-form: \(x^2 = \Frac{-13 \pm \sqrt{169 - 144}}{2} = \Frac{-13 \pm 5}2 = -9\) and \(-4\) giving an intermediate factorization of \((x^2 + 4)(x^2 + 9) = x^4 + 13x^2 + 36~\chec\).&nbsp; \(x^2 + 4 = 0 \implies x^2 = -4 \implies x = \pm2i\), while, similarly, \(x^2 + 9 = 0 \implies x = \pm3i\).&nbsp; Thus the zeros are \(\box{\pm2i, \pm3i}\) and the complete factorization is \(\box{f(x) = (x + 2i)(x - 2i)(x + 3i)(x - 3i)}\).&nbsp; (Checks left to the reader.)
+<br><br></p>
+
+<p><a name="6.40" class="goback" onclick="winhisback()"><strong>6.40</strong></a>)
+\(f(x) = 2x^4 + x^3 - 35x^2 - 113x + 65\)</p>
+
+<p><strong>Sln</strong>: The possible rational zeros are \(\pm1, \pm5, \pm13, \pm65, \pm\Frac12, \pm\Frac52, \pm\Frac{13}2, \pm\Frac{65}2\).&nbsp; Five looks like a good candidate:
+\[\begin{array}{r|rrrrr}
+5 &amp; 2 &amp;   1 &amp; -35 &amp; -113 &amp;  65 \\
+   &amp;    &amp; 10 &amp;  55 &amp;  100 &amp; -65\\
+\hline
+   &amp; 2 &amp; 11 &amp;  20  &amp; -13  &amp; 0
+\end{array}\]
+So \(5\) is a solution, \(x - 5\) is a factor, and \(2x^3 + 11x + 20x - 13\) is the other (intermediate) factor.&nbsp; After much trial and error, we found that \(\Frac12 = 0.5\) is another zero:
+\[\begin{array}{r|rrrr}
+0.5 &amp; 2 &amp; 11 &amp;  20 &amp; -13 \\
+      &amp;    &amp;   1 &amp;    6 &amp;  13 \\
+\hline
+      &amp; 2 &amp; 12 &amp;  26 &amp;  0
+\end{array}\]
+so \(2x - 1\) is another factor, leaving \(x^2 + 6x + 13\) as the remaining intermediate factor.&nbsp; The zeros of this are \(\Frac{-6 \pm \sqrt{36 - 52}}2 = \Frac{-6 \pm \sqrt{-16}}2 = -3 \pm 2i\), so the final list of zeros is:
+\(\box{\frac12, 5, -3+2i, -3-2i}\) and \(\box{f(x) = (2x-1)(x-5)(x + 3 - 2i)(x + 3 + 2i)}\) is the complete factorization.&nbsp; (Checks left to the reader.)
+<br></p>
 
 <p><a name="Credits"></a></p>
 
