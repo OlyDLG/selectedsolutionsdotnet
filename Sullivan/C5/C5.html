@@ -88,7 +88,7 @@ Section 1: Done (22 problems)
 Section 2: Done (11 problems)
 Section 3: Done (8 problems)
 Section 4: Done (13 problems)
-Section 5: 18 entered, 12 done
+Section 5: 18 entered, 13 done
 Section 6: 10 Entered
 -->
 
@@ -247,8 +247,8 @@ Section 6: 10 Entered
     <td><a href="#5.80">5.80</a></td>
     <td><a href="#5.96">5.96</a></td>
     <td><a href="#5.102">5.102</a></td>
-    <td><a href="#5.108">5.108</a></td>
-    <td><a href="#5.112">5.112</a></td-->
+    <td><a href="#5.108">5.108</a></td-->
+    <td><a href="#5.112">5.112</a></td>
   </tr>
   <tr>
    <th colspan=10>Section 6: Complex Zeros; Fundamental Theorem of Algebra</th>
@@ -1153,13 +1153,24 @@ __Sln__:
 Use the Factor Theorem to prove that $x+c$ is a factor of $x^n + c^n$ if $n \ge 1$ is an odd integer.
 
 __Sln__:
-<br><br>
-
-<a name="5.112" class="goback" onclick="winhisback()">__5.112__</a>)
-What is the length of the edge of a cube if its volume could be doubled by an increase of 6 centimeters in one edge, an increase of 12 centimeters in a second edge, and a decrease of 4 centimeters in the third edge? 
-
-__Sln__: First note that the resulting ___parallelepiped___ (&quot;box&quot;) will not be a cube, so don’t be thinking that you’re trying to find a new cube that satisfies the requirements.
 <br><br-->
+
+<p><a name="5.112" class="goback" onclick="winhisback()"><strong>5.112</strong></a>)
+What is the length of the edge of a cube if its volume could be doubled by an increase of 6 centimeters in one edge, an increase of 12 centimeters in a second edge, and a decrease of 4 centimeters in the third edge? </p>
+
+<p><strong>Sln</strong>: First note that the resulting <strong><em>parallelepiped</em></strong> (&quot;box&quot;) will not be a cube, so don’t be thinking that you’re trying to find a new cube that satisfies the requirements.&nbsp; Let \(x\) be the length of the edge of the cube; then: \(x^3\) gives its volume; \(x + 6\), \(x + 12\), and \(x - 4\) are the edge lengths of the larger box, whose volume is thus given by \((x + 6)(x + 12)(x - 4)\); and we require this product to be \(2x^3\).&nbsp; Thus we need to solve the equation: 
+\[2x^3 = x^3 + 14x^2 - 288 \implies x^3 - 14x^2 + 288 = 0\]
+The possible rational zeros are \(\pm1, \pm2, \pm3, \pm4, \pm6, \pm8, \pm9, \pm12, \pm16, \pm18, \pm24, \pm32, \pm36, \pm48, \pm72, \pm96, \pm144, \pm288\).&nbsp; We’re looking for a positive solution, \(r\), which, anticipating the synthetic division, we’re going to multiply by \(1\), add to \(-14\), multiply \(r\) by that sum, add that to \(0\), and then multiply \(r\) by that sum, and need that to equal \(-288\).&nbsp; Working backwards, we observe that \(-288 = (12)(-24)\), \(-24 = (12)(-2)\), and \(-2 = -14 + (12)(1)\) so \(12\) should work...but we do the synthetic division anyway to confirm (and to get the other factor, because there may be more than one solution): 
+\[\begin{array}{r|rrrr}
+12 &amp; 1 &amp; -14 &amp;    0 &amp;  288 \\
+     &amp;    &amp;  12 &amp; -24 &amp; -288 \\
+\hline
+     &amp; 1 &amp;   -2 &amp; -24  &amp;   0
+\end{array}\]
+So \(12\) is a solution, \(x - 12\) is a factor, and the other factor is \(x^2 - 2x - 24 = (x - 6)(x + 4)\); setting this equal to zero, we see that \(6\) is also a solution (\(-4\) is also a solution of the algebraic problem, but not a solution of the problem: why?)&nbsp; Before we box it all up we check in the original problem: \(12^3 = 1,728\) while \((12 + 6)(12 + 12)(12 - 4) = 3,456 = 2(1,728)~\chec\);<br>
+ \(6^3 = 216\) while \((6 + 6)(6 + 12)(6 - 4) = 432 = 2(216)~\chec\).&nbsp; So the edge lengths that meet the requirements are:
+\[\box{6\text{ cm. and }12\text{ cm.}}\]
+<br></p>
 
 <h2>Section 6: Complex Zeros; Fundamental Theorem of Algebra</h2>
 
