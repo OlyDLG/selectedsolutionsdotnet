@@ -84,7 +84,7 @@ pre code, pre tt{ background-color:transparent; border:none; }
 </style>
 </head>
 <body><!-- Section Status
-Section 1: 11 entered, 2 done
+Section 1: 11 entered, 4 done
 Section 2: Not started
 Section 3: Done
 Section 4: Not started
@@ -152,10 +152,10 @@ Section 5: Done
   <tr>
     <td><a href="#1.10">1.10</a></td>
     <!--td><a href="#1.16">1.16</a></td>
-    <td><a href="#1.20">1.20</a></td>
+    <td><a href="#1.20">1.20</a></td-->
     <td><a href="#1.24">1.24</a></td>
     <td><a href="#1.28">1.28</a></td>
-    <td><a href="#1.30">1.30</a></td>
+    <!--td><a href="#1.30">1.30</a></td>
     <td><a href="#1.36">1.36</a></td>
     <td><a href="#1.40">1.40</a></td>
     <td><a href="#1.44">1.44</a></td>
@@ -227,82 +227,111 @@ Section 5: Done
 The general linear function is given by \(f(x) = mx + b\), so \(\Delta f = \Frac{(mx_2 + b) - (mx_1 + b)}{x_2 - x_1} = \Frac{m\cancel{(x_2 - x_1)}}{\cancel{x_2 - x_1}} = m.~~\blksq\)
 <br><br></p>
 
-<p><strong>16</strong>, <strong>20</strong>) For the given linear function: <strong>a</strong>) state the slope and \(y\)-intercept; <strong>b</strong>) indicate the slope and intercept on a graph of the function; <strong>c</strong>) state the average rate of change of the function; <strong>d</strong>) state whether the function is increasing, decreasing, or constant.</p>
+<!--__16__, __20__) For the given linear function: __a__) state the slope and $y$-intercept; __b__) indicate the slope and intercept on a graph of the function; __c__) state the average rate of change of the function; __d__) state whether the function is increasing, decreasing, or constant.
 
-<p><a name="1.16" class="goback" onclick="winhisback()"><strong>1.16</strong></a>)
-\(p(x) = -x + 6\)</p>
+<a name="1.16" class="goback" onclick="winhisback()">__1.16__</a>)
+$p(x) = -x + 6$
 
-<p><strong>Sln</strong>:
-<br><br></p>
+__Sln__:
+<br><br>
 
-<p><a name="1.20" class="goback" onclick="winhisback()"><strong>1.20</strong></a>)
-\(G(x) = -2\)</p>
+<a name="1.20" class="goback" onclick="winhisback()">__1.20__</a>)
+$G(x) = -2$
 
-<p><strong>Sln</strong>:
-<br><br></p>
+__Sln__:
+<br><br-->
 
 <p><strong>24</strong>, <strong>28</strong>) A function is given in tabular form: determine whether or not it is linear, and if it is, state its slope.</p>
 
-<p><a name="1.24" class="goback" onclick="winhisback()"><strong>1.24</strong></a>)<br>
-\(\begin{array}{r|ccccc}
+<p><a name="1.24" class="goback" onclick="winhisback()"><strong>1.24</strong></a>)
+\(\begin{array}{r|r|r|r|r|r}
 x &amp; -2 &amp; -1 &amp; 0 &amp; 1 &amp; 2 \\
 \hline
 f(x) &amp; -4 &amp; 0 &amp; 4 &amp; 8 &amp; 12 \\
 \end{array}
 \)</p>
 
-<p><strong>Sln</strong>:
+<p><strong>Sln</strong>: A function is linear if <strong><em>the change</em></strong> in one variable, divided by <strong><em>the change</em></strong> in the other variable, is constant, i.e., doesn’t depend on &quot;where&quot; along the data we choose to compute these changes.&nbsp; A convenient way to determine this for tabularly-given data is to expand the table with the necessary calculations, like so:<br></p>
+
+<p>\(\begin{array}{r|r|r|r|r|r}
+x &amp; -2 &amp; -1 &amp; 0 &amp; 1 &amp; 2 \\
+\hline
+\Delta x &amp;  &amp; -1 - (-2) = 1 &amp; 0 - (-1) = 1 &amp; 1 - 0 = 1 &amp; 2 - 1 = 1 \\
+\hline
+f(x) &amp; -4 &amp; 0 &amp; 4 &amp; 8 &amp; 12 \\
+\hline
+\Delta f &amp;  &amp; 0 - (-4) = 4 &amp; 4 - 0 = 4 &amp; 8 - 4 = 4 &amp; 12 - 8 = 4  \\
+\hline
+\Delta f / \Delta x &amp;  &amp; 4/1 = 4 &amp; 4/1 = 4 &amp; 4/1 = 4 &amp; 4/1 = 4  \\
+\end{array}
+\)</p>
+
+<p>Since \(\Delta f/\Delta x\) is the same in every cell of the bottom row, the function specified by this data \(\box{\text{is linear}}\), with a slope given by the constant ratio \(\Delta f/\Delta x = \box{4}\). 
 <br><br></p>
 
 <p><a name="1.28" class="goback" onclick="winhisback()"><strong>1.28</strong></a>)
-\(\begin{array}{r|ccccc}
+\(\begin{array}{r|r|r|r|r|r}
 x &amp; -2 &amp; -1 &amp; 0 &amp; 1 &amp; 2 \\
 \hline
 f(x) &amp; 0 &amp; 1 &amp; 4 &amp; 9 &amp; 16 \\
 \end{array}
 \)</p>
 
-<p><strong>Sln</strong>:
+<p><strong>Sln</strong>:<br>
+\(\begin{array}{r|r|r|r|r|r}
+x &amp; -2 &amp; -1 &amp; 0 &amp; 1 &amp; 2 \\
+\hline
+\Delta x &amp; &amp; -1-(-2)=1 &amp; 0-(-1)=1 &amp; 1-0=1 &amp; 2-1=1 \\
+\hline
+f(x) &amp; 0 &amp; 1 &amp; 4 &amp; 9 &amp; 16 \\
+\hline
+\Delta f &amp; &amp; 1-0=1 &amp; 4-1=3 &amp; 9-4=5 &amp; 16-9=7 \\
+\hline
+\Delta f/\Delta x &amp; &amp; 1/1=1 &amp; 3/1=3 &amp; 5/1=5 &amp; 7/1=7 \\
+\end{array}
+\)</p>
+
+<p>Since \(\Delta f/\Delta x\) varies depending on where we make the calculation, this function is \(\box{\text{nonlinear}}\) and has no single slope.
 <br><br></p>
 
-<p><a name="1.30" class="goback" onclick="winhisback()"><strong>1.30</strong></a>)
-Given \(f(x) = 3x + 5, g(x) = -2x + 15\), <strong>c</strong>) solve \(f(x) = g(x)\) and <strong>e</strong>) on a graph of both functions on the same set of axes, label the point that represents the solution of the equation.</p>
+<!--a name="1.30" class="goback" onclick="winhisback()">__1.30__</a>)
+Given $f(x) = 3x + 5, g(x) = -2x + 15$, __c__) solve $f(x) = g(x)$ and __e__) on a graph of both functions on the same set of axes, label the point that represents the solution of the equation.
 
-<p><strong>Sln</strong>:
-<br><br></p>
+__Sln__:
+<br><br>
 
-<p><a name="1.36" class="goback" onclick="winhisback()"><strong>1.36</strong></a>)
+<a name="1.36" class="goback" onclick="winhisback()">__1.36__</a>)
 Use this figure:
 <div class="fpimg"><img src="./Graphs/SullivanC4S1P36.png"></div>
-to solve: <strong>a</strong>) \(f(x) = g(x)\); and <strong>b</strong>) \(g(x) \lt f(x) \le h(x)\).</p>
+to solve: __a__) $f(x) = g(x)$; and __b__) $g(x) \lt f(x) \le h(x)$.
 
-<p><strong>Sln</strong>:
-<br><br></p>
+__Sln__:
+<br><br>
 
-<p><a name="1.40" class="goback" onclick="winhisback()"><strong>1.40</strong></a>)
-<strong>Supply and Demand</strong>\(~~~\) Suppose that the quantity supplied \(S\) and quantity demanded \(D\) of hot dogs at a baseball game are given by the following functions: 
-\[\begin{array}{ccrcr}
-S(p) &amp; = &amp; -2000 &amp; + &amp; 3000p \\
-D(p) &amp; = &amp; 10,000 &amp; - &amp; 1000p 
+<a name="1.40" class="goback" onclick="winhisback()">__1.40__</a>)
+__Supply and Demand__$~~~$ Suppose that the quantity supplied $S$ and quantity demanded $D$ of hot dogs at a baseball game are given by the following functions: 
+$$\begin{array}{ccrcr}
+S(p) & = & -2000 & + & 3000p \\
+D(p) & = & 10,000 & - & 1000p 
 \end{array}
-\]
-where \(p\) is the price of a hot dog.&nbsp; <strong>a</strong>) Find the equilibrium price for hot dogs at the baseball game; what is the equilibrium quantity of hot dogs?&nbsp; <strong>b</strong>) Determine the prices for which the quantity demanded is less than the quantity supplied.&nbsp; <strong>c</strong>) What do you think will eventually happen to the price of hot dogs if the quantity demanded is less than the quantity
-supplied?</p>
+$$
+where $p$ is the price of a hot dog.&nbsp; __a__) Find the equilibrium price for hot dogs at the baseball game; what is the equilibrium quantity of hot dogs?&nbsp; __b__) Determine the prices for which the quantity demanded is less than the quantity supplied.&nbsp; __c__) What do you think will eventually happen to the price of hot dogs if the quantity demanded is less than the quantity
+supplied?
 
-<p><strong>Sln</strong>:
-<br><br></p>
+__Sln__:
+<br><br>
 
-<p><a name="1.44" class="goback" onclick="winhisback()"><strong>1.44</strong></a>)
-Let \(R\) represent a company’s revenue, \(C\) represent the company’s costs, and \(x\) represent the number of units produced and sold each day; the point at which a company’s profit, \(R - C\), equals zero is called the company’s <strong><em>break-even point</em></strong>.&nbsp; Suppose that for a particular company, \(R(x) = 12x\) and \(C(x) = 10x + 15,000\): <strong>a</strong>) what is the company’s break-even point? and <strong>b</strong>) solve \(R(x) \gt C(x)\) (which represents the number of units that the company must sell to earn a profit).</p>
+<a name="1.44" class="goback" onclick="winhisback()">__1.44__</a>)
+Let $R$ represent a company’s revenue, $C$ represent the company’s costs, and $x$ represent the number of units produced and sold each day; the point at which a company’s profit, $R - C$, equals zero is called the company’s ___break-even point___.&nbsp; Suppose that for a particular company, $R(x) = 12x$ and $C(x) = 10x + 15,000$: __a__) what is the company’s break-even point? and __b__) solve $R(x) \gt C(x)$ (which represents the number of units that the company must sell to earn a profit).
 
-<p><strong>Sln</strong>:
-<br><br></p>
+__Sln__:
+<br><br>
 
-<p><a name="1.50" class="goback" onclick="winhisback()"><strong>1.50</strong></a>)
-<strong>Long Distance</strong>\(~~~\)A phone company offers a domestic long distance package by charging \(\$5\) plus \(\$0.05\) per minute.&nbsp; <strong>a</strong>) Write a linear model that gives the cost \(C\), in dollars, of talking \(x\) minutes. <strong>b</strong>) What is the cost of talking \(105\) minutes? \(180\) minutes?</p>
+<a name="1.50" class="goback" onclick="winhisback()">__1.50__</a>)
+__Long Distance__$~~~$A phone company offers a domestic long distance package by charging $\$5$ plus $\$0.05$ per minute.&nbsp; __a__) Write a linear model that gives the cost $C$, in dollars, of talking $x$ minutes. __b__) What is the cost of talking $105$ minutes? $180$ minutes?
 
-<p><strong>Sln</strong>:
-<br><br></p>
+__Sln__:
+<br><br-->
 
 <p><a name="1.55" class="goback" onclick="winhisback()"><strong>1.55</strong></a>)
 Under what circumstances is a linear function \(f(x) = mx + b\) odd? Can a linear function ever be even?</p>
