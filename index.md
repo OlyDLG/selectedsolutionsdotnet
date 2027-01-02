@@ -119,7 +119,7 @@ $~~~~~$Sections: <!--1. Functions$~~~~~$-->2. The Graph of a Function$~~~~~$3. P
             </ul>
             <ul>
                [Chapter 4: Linear and Quadratic Functions](./Sullivan/C4/C4.html)<br>
-$~~~~~$Sections: <sp class="incomplete">1. Linear Functions and Their Properties</sp>$~~~~~$<!--2. Linear Models: Building Linear Functions from Data$~~~~~$-->3. Quadratic Functions and Their Properties$~~~~~$<!--4. Build Quadratic Models from Verbal Descriptions and from Data$~~~~~$-->5. Inequalities Involving Quadratic Functions.
+$~~~~~$Sections: 1. Linear Functions and Their Properties$~~~~~$<!--2. Linear Models: Building Linear Functions from Data$~~~~~$-->3. Quadratic Functions and Their Properties$~~~~~$<!--4. Build Quadratic Models from Verbal Descriptions and from Data$~~~~~$-->5. Inequalities Involving Quadratic Functions.
             </ul>
             <ul>
                [Chapter 5: Polynomial and Rational Functions](./Sullivan/C5/C5.html)<br>
